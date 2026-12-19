@@ -3,15 +3,13 @@ require("dotenv").config();
 import type { Express, NextFunction, Request, Response} from 'express'
 const express = require('express');
 const passport = require('passport');
-const session = require("express-session");
 const path = require("path");
-const MongoStore = require("connect-mongo").default;
 const logger = require('./utils/logger')
 
 const userModel = require('./models/users.model')
 const {userRouter} = require('./routes/user.route')
 const { eventRouter} = require('./routes/events.route')
-const { paymentRouter } = require('./routes/payment.route')
+const  {paymentRouter}  = require('./routes/payment.route')
 const sessionMiddleware = require('./config/session')
 
 const app: Express = express();
@@ -36,13 +34,15 @@ passport.deserializeUser(userModel.deserializeUser());
 app.set("views", path.join(__dirname, "..", "views"));
 app.set("view engine", "ejs");
 
-//user 
+
+
+// //user 
 app.use('/auth', userRouter);
 
-//event
+// //event
 app.use('/event', eventRouter);
 
-//payment
+// //payment
 app.use('/payment', paymentRouter);
 
 // app.get('/', (req: Request,res: Response<{message: string}>): void => {

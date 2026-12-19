@@ -54,9 +54,12 @@ const payTicketHandler = async (user, payload, callback) => {
         });
         return callback?.({
             success: false,
-            code: error?.status && error.status < 500
-                ? "INVALID_PAYMENT"
-                : "SERVER_ERROR",
+            status: error?.status && error.status < 500 ? error.status : 500,
+            code: error?.status === 403
+                ? "FORBIDDEN"
+                : error?.status && error.status < 500
+                    ? "INVALID_PAYMENT"
+                    : "SERVER_ERROR",
             message: publicMessage(error, "Unable to checkout. Please try again")
         });
     }
@@ -93,10 +96,34 @@ const getMyPaymentsController = async (req, res, next) => {
                 amount: p.amount,
                 currency: p.currency,
                 status: p.status,
-                paidAt: p.status === 'success' ? p.paidAt : null,
+                paidAt: p.status === 'successful' ? p.paidAt : null,
                 createdAt: p.createdAt
             }))
         });
+    }
+    catch (error) {
+        next(error);
+    }
+};
+const getCreatorSummaryController = async (req, res, next) => {
+    try {
+        const user = req.user;
+        if (!user?._id) {
+            res.status(401).json({
+                success: false,
+                message: 'Authentication required'
+            });
+            return;
+        }
+        if (user.role !== 'creator') {
+            res.status(403).json({
+                success: false,
+                message: 'Only event creators can view ticket sales.'
+            });
+            return;
+        }
+        const data = await paymentService.getCreatorSalesSummary(String(user._id));
+        res.status(200).json({ success: true, data });
     }
     catch (error) {
         next(error);
@@ -124,6 +151,7 @@ module.exports = {
     payTicketHandler,
     verifyPaymentController,
     getMyPaymentsController,
+    getCreatorSummaryController,
     webhookController
 };
 //# sourceMappingURL=payment.controller.js.map

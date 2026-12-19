@@ -175,6 +175,102 @@ const getUserPayments = async (userId: string) => {
     .sort({ createdAt: -1 });
 };
 
+// ---------------------------------------------------------------------------
+// Creator dashboard: money received per event (own events only).
+// ---------------------------------------------------------------------------
+// Finds which field on the Event schema stores the creator, so this works
+// whatever the model calls it.
+const OWNER_FIELD_CANDIDATES = [
+  "createdBy",
+  "creator",
+  "organizer",
+  "organiser",
+  "owner",
+  "user",
+  "userId",
+  "host",
+];
+
+function eventOwnerField(): string {
+  const field = OWNER_FIELD_CANDIDATES.find((f) => (Event as any).schema.path(f));
+  if (!field) {
+    throw new Error(
+      "Event model has no creator field. Expected one of: " +
+        OWNER_FIELD_CANDIDATES.join(", "),
+    );
+  }
+  return field;
+}
+
+const getCreatorSalesSummary = async (creatorId: string) => {
+  if (!Types.ObjectId.isValid(creatorId)) throw fail("Invalid user ID");
+
+  const events: any[] = await Event.find({ [eventOwnerField()]: creatorId })
+    .select("title status capacity")
+    .sort({ createdAt: -1 })
+    .lean();
+
+  if (events.length === 0) {
+    return {
+      events: [],
+      totals: { totalAmount: 0, eventCount: 0, openEvents: 0, ticketsSold: 0 },
+    };
+  }
+
+  // Only successful payments count as sales.
+  const sales = await Payment.aggregate([
+    {
+      $match: {
+        event: { $in: events.map((e) => e._id) },
+        status: "successful",
+      },
+    },
+    {
+      $group: {
+        _id: "$event",
+        totalAmount: { $sum: "$amount" },
+        ticketsSold: { $sum: 1 },
+        buyers: { $addToSet: "$user" },
+        lastPurchaseAt: { $max: "$paidAt" },
+      },
+    },
+    {
+      $project: {
+        totalAmount: 1,
+        ticketsSold: 1,
+        lastPurchaseAt: 1,
+        attendees: { $size: "$buyers" },
+      },
+    },
+  ]);
+
+  const byEvent = new Map<string, any>(sales.map((s: any) => [String(s._id), s]));
+
+  const rows = events.map((e) => {
+    const s = byEvent.get(String(e._id));
+    return {
+      _id: e._id,
+      title: e.title,
+      status: e.status,
+      capacity: e.capacity || 0,
+      attendees: s?.attendees ?? 0,
+      ticketsSold: s?.ticketsSold ?? 0,
+      totalAmount: s?.totalAmount ?? 0, // naira, same unit as Payment.amount
+      lastPurchaseAt: s?.lastPurchaseAt ?? null,
+    };
+  });
+
+  return {
+    events: rows,
+    totals: {
+      totalAmount: rows.reduce((sum, r) => sum + r.totalAmount, 0),
+      eventCount: rows.length,
+      openEvents: rows.filter((r) => r.status === "open").length,
+      ticketsSold: rows.reduce((sum, r) => sum + r.ticketsSold, 0),
+    },
+  };
+};
+
 // Paystack signs the raw webhook body with HMAC-SHA512 using the secret key.
 const isValidWebhookSignature = (
   rawBody: Buffer | undefined,
@@ -194,5 +290,6 @@ module.exports = {
   initiatePayment,
   finalizePayment,
   getUserPayments,
+  getCreatorSalesSummary,
   isValidWebhookSignature,
 };

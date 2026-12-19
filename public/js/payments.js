@@ -1,17 +1,24 @@
-
 (function () {
   "use strict";
 
   var root = document.getElementById("payments-app");
   if (!root) return;
 
+  var IS_CREATOR = root.dataset.role === "creator";
+
   var $ = function (sel) { return root.querySelector(sel); };
-  var toast = $("[data-toast]");
+  var loader = $("[data-loading]");
+  var panel = $("[data-panel]");
+  var summary = $("[data-summary]");
+  var alertBox = $("[data-history-alert]");
+  var toast = $("[data-toast]"); // attendee view only
+
+  // Attendee view only
   var table = $("[data-history-table]");
   var body = $("[data-history-body]");
   var empty = $(".empty");
-  var alertBox = $("[data-history-alert]");
-  var summary = $("[data-summary]");
+
+  var redirecting = false;
 
   var dateFmt = new Intl.DateTimeFormat(undefined, {
     weekday: "short",
@@ -25,6 +32,13 @@
   var moneyFmt = new Intl.NumberFormat(undefined, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2
+  });
+
+  // Creator amounts always show as ₦1,234.00, whatever the browser locale.
+  var nairaFmt = new Intl.NumberFormat(undefined, {
+    style: "currency",
+    currency: "NGN",
+    currencyDisplay: "narrowSymbol"
   });
 
   // These are the statuses stored in MongoDB.
@@ -43,6 +57,7 @@
     error: ["We couldn’t confirm that payment. If you were charged, it will show up below once confirmed.", true]
   };
 
+  // ---------- helpers ----------
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -56,6 +71,36 @@
     node.hidden = !message;
   }
 
+  // Takes the skeleton cards away once data has rendered (or failed).
+  // If we're bouncing to /login the skeleton stays up, so no empty state flashes first.
+  function finishLoading() {
+    if (redirecting) return;
+    if (loader) loader.hidden = true;
+    root.setAttribute("aria-busy", "false");
+  }
+
+  async function getJson(url) {
+    var res = await fetch(url, {
+      credentials: "same-origin",
+      headers: { Accept: "application/json" }
+    });
+
+    if (res.status === 401) {
+      redirecting = true;
+      window.location.assign("/login");
+      return null;
+    }
+
+    var data = null;
+    try { data = await res.json(); } catch (e) { /* non-JSON body */ }
+
+    if (!res.ok) {
+      throw new Error((data && data.message) || "Unable to load payments.");
+    }
+    return data || {};
+  }
+
+  // ---------- attendee ----------
   function showReturnedPayment() {
     var status = new URLSearchParams(window.location.search).get("payment");
     if (!status) return;
@@ -143,21 +188,8 @@
     show(alertBox, "");
 
     try {
-      var res = await fetch("/payment/history", {
-        credentials: "same-origin",
-        headers: { Accept: "application/json" }
-      });
-
-      if (res.status === 401) {
-        window.location.assign("/login");
-        return;
-      }
-
-      var data = await res.json();
-
-      if (!res.ok) {
-        throw new Error(data.message || "Unable to load payments.");
-      }
+      var data = await getJson("/payment/history");
+      if (!data) return;
 
       var rows = Array.isArray(data.data) ? data.data : [];
 
@@ -206,10 +238,114 @@
         alertBox,
         err.message || "Unable to load payments."
       );
+    } finally {
+      if (!redirecting) panel.hidden = false;
+      finishLoading();
     }
   }
 
-  showReturnedPayment();
-  loadHistory();
+  // ---------- creator ----------
+  function detailRow(label, value) {
+    var row = el("div");
+    row.appendChild(el("dt", null, label));
+    row.appendChild(el("dd", null, value));
+    return row;
+  }
+
+  function ticketsLabel(ev) {
+    var sold = Number(ev.ticketsSold) || 0;
+    var capacity = Number(ev.capacity) || 0;
+    var label = sold + " of " + capacity;
+    if (capacity > 0) {
+      label += sold >= capacity
+        ? " · Sold out"
+        : " · " + Math.round((sold / capacity) * 100) + "%";
+    }
+    return label;
+  }
+
+  // Same card shell as the events page, with sales figures instead of event details.
+  function buildSalesCard(ev) {
+    var card = el("article", "event-card");
+    var cardBody = el("div", "event-card__body");
+
+    var head = el("div", "event-card__head");
+    head.appendChild(el("h3", "event-card__title", ev.title));
+    head.appendChild(el("span", "badge", ev.status));
+    cardBody.appendChild(head);
+
+    var details = el("dl", "details");
+    details.appendChild(detailRow("Attendees", String(Number(ev.attendees) || 0)));
+    details.appendChild(detailRow("Tickets sold", ticketsLabel(ev)));
+    details.appendChild(detailRow(
+      "Latest purchase",
+      ev.lastPurchaseAt ? dateFmt.format(new Date(ev.lastPurchaseAt)) : "—"
+    ));
+    cardBody.appendChild(details);
+
+    var amount = el("p", "event-card__price", nairaFmt.format(Number(ev.totalAmount) || 0));
+    amount.appendChild(document.createTextNode(" "));
+    amount.appendChild(el("span", "muted", "received"));
+    cardBody.appendChild(amount);
+
+    card.appendChild(cardBody);
+    return card;
+  }
+
+  async function loadCreatorSales() {
+    show(alertBox, "");
+
+    var cards = $("[data-cards]");
+    var grid = $("[data-card-grid]");
+    var noEvents = $("[data-empty-no-events]");
+    var noSales = $("[data-empty-no-sales]");
+
+    try {
+      var res = await getJson("/payment/creator-summary");
+      if (!res) return;
+
+      var data = res.data || {};
+      var events = Array.isArray(data.events) ? data.events : [];
+      var totals = data.totals || {};
+
+      var hasEvents = events.length > 0;
+      var hasSales = Number(totals.ticketsSold) > 0;
+
+      // Cards only when there's something real to show; otherwise a friendly message.
+      summary.hidden = !hasSales;
+      cards.hidden = !hasSales;
+      panel.hidden = hasSales;
+      noEvents.hidden = hasEvents;
+      noSales.hidden = !hasEvents || hasSales;
+
+      if (hasSales) {
+        $("[data-total]").textContent = nairaFmt.format(Number(totals.totalAmount) || 0);
+        $("[data-count-events]").textContent = Number(totals.eventCount) || events.length;
+        $("[data-count-open]").textContent = Number(totals.openEvents) || 0;
+        $("[data-count-tickets]").textContent = Number(totals.ticketsSold) || 0;
+
+        var frag = document.createDocumentFragment();
+        events.forEach(function (ev) { frag.appendChild(buildSalesCard(ev)); });
+        grid.replaceChildren(frag);
+      }
+    } catch (err) {
+      summary.hidden = true;
+      cards.hidden = true;
+      noEvents.hidden = true;
+      noSales.hidden = true;
+      panel.hidden = false;
+
+      show(alertBox, err.message || "Unable to load ticket sales.");
+    } finally {
+      finishLoading();
+    }
+  }
+
+  if (IS_CREATOR) {
+    loadCreatorSales();
+  } else {
+    showReturnedPayment();
+    loadHistory();
+  }
 
 })();

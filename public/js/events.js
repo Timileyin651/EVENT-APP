@@ -152,7 +152,8 @@
     body.appendChild(meta);
 
     body.appendChild(el("p", "event-card__price", ev.price > 0 ? moneyFmt.format(ev.price) : "Free"));
-    if (ev.status === "open" && ev.price > 0) {
+    // Creators can't buy tickets (the server rejects it too), so they never get the button.
+    if (ev.status === "open" && ev.price > 0 && !IS_CREATOR) {
       var buyButton = el("button", "btn btn--buy", "Buy Ticket");
       buyButton.type = "button";
       buyButton.addEventListener("click", function () { buyTicket(ev, buyButton); });

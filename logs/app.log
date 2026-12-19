@@ -649,3 +649,103 @@
 {"level":"error","message":"payTicket error You already have a ticket for this event","stack":"Error: You already have a ticket for this event\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:43:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T14:14:36.722Z"}
 {"level":"error","message":"Socket disconnected","socketId":"jhhLDmlxURQxW5s8AAAA","timestamp":"2026-12-19T14:29:03.602Z"}
 {"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T14:29:17.422Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-19T15:12:35.685Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:13:18.081Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:15:25.072Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:22:17.370Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T15:22:37.601Z"}
+{"level":"info","message":"Connected uTORros_b4ycgk3PAAAA","timestamp":"2026-12-19T15:23:00.756Z"}
+{"level":"error","message":"Socket disconnected","socketId":"uTORros_b4ycgk3PAAAA","timestamp":"2026-12-19T15:23:16.066Z"}
+{"level":"info","message":"Connected 47tsGPmxMSiULJKYAAAB","timestamp":"2026-12-19T15:23:26.450Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:26:34.047Z"}
+{"level":"info","message":"Connected 201ygoCKJfvKV0d9AAAA","timestamp":"2026-12-19T15:26:35.278Z"}
+{"level":"error","message":"Socket disconnected","socketId":"201ygoCKJfvKV0d9AAAA","timestamp":"2026-12-19T15:26:59.599Z"}
+{"level":"info","message":"Connected dWCy-b3nUKQF16FGAAAB","timestamp":"2026-12-19T15:27:02.058Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T15:27:07.021Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T15:27:07.033Z"}
+{"level":"error","message":"Socket disconnected","socketId":"dWCy-b3nUKQF16FGAAAB","timestamp":"2026-12-19T15:27:07.096Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:27:27.605Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T15:27:40.721Z"}
+{"level":"info","message":"Connected ybsGwhbLPlfZQelHAAAA","timestamp":"2026-12-19T15:27:45.121Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB Socket 'secureConnect' timed out after 30245ms (connectTimeoutMS: 30000)","stack":"MongoNetworkTimeoutError: Socket 'secureConnect' timed out after 30245ms (connectTimeoutMS: 30000)\n    at TLSSocket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connect.js:316:20)\n    at Object.onceWrapper (node:events:630:28)\n    at TLSSocket.emit (node:events:509:28)\n    at Socket._onTimeout (node:net:611:8)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)","timestamp":"2026-12-19T15:30:47.153Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:31:23.352Z"}
+{"level":"info","message":"Connected glUdhA2x3_4nLGAAAAAA","timestamp":"2026-12-19T15:31:29.603Z"}
+{"level":"error","message":"Socket disconnected","socketId":"glUdhA2x3_4nLGAAAAAA","timestamp":"2026-12-19T15:31:43.898Z"}
+{"level":"info","message":"Connected YzOmjaYVVdG_faLbAAAB","timestamp":"2026-12-19T15:31:47.411Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T15:31:49.094Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T15:31:49.109Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T15:32:04.434Z"}
+{"level":"info","message":"Connected XuXPWpOJlRP50F7EAAAC","timestamp":"2026-12-19T15:32:12.236Z"}
+{"level":"error","message":"Socket disconnected","socketId":"YzOmjaYVVdG_faLbAAAB","timestamp":"2026-12-19T15:32:31.590Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:33:41.227Z"}
+{"level":"info","message":"Connected 7O6hED9WMa3EqNkyAAAA","timestamp":"2026-12-19T15:33:42.506Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:34:03.490Z"}
+{"level":"info","message":"Connected AeSU17gxPmdnneuOAAAA","timestamp":"2026-12-19T15:34:06.725Z"}
+{"level":"error","message":"Socket disconnected","socketId":"AeSU17gxPmdnneuOAAAA","timestamp":"2026-12-19T15:34:12.032Z"}
+{"level":"info","message":"Connected 2NaW3k3KX52YqW8pAAAB","timestamp":"2026-12-19T15:34:18.281Z"}
+{"level":"error","message":"payTicket error This event has already ended","stack":"Error: This event has already ended\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:32:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T15:34:20.602Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T15:34:33.342Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T15:34:33.349Z"}
+{"level":"error","message":"Socket disconnected","socketId":"2NaW3k3KX52YqW8pAAAB","timestamp":"2026-12-19T15:34:33.396Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T15:34:47.298Z"}
+{"level":"error","timestamp":"2026-12-19T15:34:51.310Z"}
+{"level":"error","timestamp":"2026-12-19T15:38:55.170Z"}
+{"level":"info","message":"Connected O9u0yr5dJoJscDhaAAAC","timestamp":"2026-12-19T15:39:47.925Z"}
+{"level":"info","message":"Connected zdP5qIO1Fk7E0iekAAAA","timestamp":"2026-12-19T15:46:24.170Z"}
+{"level":"error","message":"Socket disconnected","socketId":"zdP5qIO1Fk7E0iekAAAA","timestamp":"2026-12-19T15:46:24.671Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:46:36.088Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T15:46:38.088Z"}
+{"level":"info","message":"Connected KN3FBt8RSwH6sq9fAAAB","timestamp":"2026-12-19T15:46:43.204Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T15:46:52.827Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T15:46:52.837Z"}
+{"level":"error","message":"Socket disconnected","socketId":"KN3FBt8RSwH6sq9fAAAB","timestamp":"2026-12-19T15:46:52.894Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T15:46:59.402Z"}
+{"level":"info","message":"Connected -SYTrc524P6oeAAFAAAC","timestamp":"2026-12-19T15:47:04.568Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T15:47:11.491Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T15:47:11.497Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T15:47:20.702Z"}
+{"level":"error","timestamp":"2026-12-19T15:47:24.777Z"}
+{"level":"error","message":"Socket disconnected","socketId":"-SYTrc524P6oeAAFAAAC","timestamp":"2026-12-19T15:47:48.265Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:51:33.517Z"}
+{"level":"error","timestamp":"2026-12-19T15:51:36.524Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:58:11.608Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T15:58:26.263Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T15:58:40.880Z"}
+{"level":"info","message":"Connected tJZ-LoUvXhjYarBCAAAA","timestamp":"2026-12-19T15:58:52.112Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:01:55.230Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:01:55.287Z"}
+{"level":"error","message":"Socket disconnected","socketId":"tJZ-LoUvXhjYarBCAAAA","timestamp":"2026-12-19T16:01:55.419Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T16:02:05.778Z"}
+{"level":"info","message":"Connected S5EIICKePbZ17_bRAAAB","timestamp":"2026-12-19T16:02:11.652Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797696136718-adebd27ccda8","timestamp":"2026-12-19T16:02:18.211Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"S5EIICKePbZ17_bRAAAB","timestamp":"2026-12-19T16:02:19.958Z"}
+{"level":"info","message":"Connected XnOXN2HOSs9xC7DpAAAC","timestamp":"2026-12-19T16:02:46.521Z"}
+{"level":"error","message":"payTicket error You already have a ticket for this event","stack":"Error: You already have a ticket for this event\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:43:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T16:02:47.885Z"}
+{"level":"error","message":"Socket disconnected","socketId":"XnOXN2HOSs9xC7DpAAAC","timestamp":"2026-12-19T16:02:50.442Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:02:58.535Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:02:58.541Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T16:03:18.863Z"}
+{"level":"info","message":"Connected MChofJ81NfMSzweOAAAD","timestamp":"2026-12-19T16:03:23.624Z"}
+{"level":"error","message":"Socket disconnected","socketId":"MChofJ81NfMSzweOAAAD","timestamp":"2026-12-19T16:03:25.144Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:03:47.069Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:03:47.075Z"}
+{"level":"info","message":"registerUser: User: boye@gmail.com signed in","timestamp":"2026-12-19T16:04:28.986Z"}
+{"level":"info","message":"Connected 1kYAfcETb3rGi3uNAAAE","timestamp":"2026-12-19T16:04:34.689Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797696277349-4bacd948a24a","timestamp":"2026-12-19T16:04:38.638Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"1kYAfcETb3rGi3uNAAAE","timestamp":"2026-12-19T16:04:39.422Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:04:54.735Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:04:54.741Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T16:05:13.268Z"}
+{"level":"info","message":"Connected VeFLsLh4V6Hp7iWdAAAF","timestamp":"2026-12-19T16:05:29.891Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:08:08.848Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:08:08.887Z"}
+{"level":"error","message":"Socket disconnected","socketId":"VeFLsLh4V6Hp7iWdAAAF","timestamp":"2026-12-19T16:08:08.960Z"}
+{"level":"info","message":"userLogin: user:boye signed in successfully","timestamp":"2026-12-19T16:08:32.490Z"}
+{"level":"info","message":"Connected gJUG9-1gGD_FjB_6AAAG","timestamp":"2026-12-19T16:08:37.197Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797696519709-db66cbc9a784","timestamp":"2026-12-19T16:08:42.796Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"gJUG9-1gGD_FjB_6AAAG","timestamp":"2026-12-19T16:08:43.150Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:08:59.125Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:08:59.130Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T16:09:07.781Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:09:19.165Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:09:19.171Z"}

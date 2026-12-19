@@ -130,6 +130,86 @@ const getUserPayments = async (userId) => {
         .populate("event", "title")
         .sort({ createdAt: -1 });
 };
+const OWNER_FIELD_CANDIDATES = [
+    "createdBy",
+    "creator",
+    "organizer",
+    "organiser",
+    "owner",
+    "user",
+    "userId",
+    "host",
+];
+function eventOwnerField() {
+    const field = OWNER_FIELD_CANDIDATES.find((f) => events_model_1.default.schema.path(f));
+    if (!field) {
+        throw new Error("Event model has no creator field. Expected one of: " +
+            OWNER_FIELD_CANDIDATES.join(", "));
+    }
+    return field;
+}
+const getCreatorSalesSummary = async (creatorId) => {
+    if (!mongoose_1.Types.ObjectId.isValid(creatorId))
+        throw fail("Invalid user ID");
+    const events = await events_model_1.default.find({ [eventOwnerField()]: creatorId })
+        .select("title status capacity")
+        .sort({ createdAt: -1 })
+        .lean();
+    if (events.length === 0) {
+        return {
+            events: [],
+            totals: { totalAmount: 0, eventCount: 0, openEvents: 0, ticketsSold: 0 },
+        };
+    }
+    const sales = await payment_model_1.default.aggregate([
+        {
+            $match: {
+                event: { $in: events.map((e) => e._id) },
+                status: "successful",
+            },
+        },
+        {
+            $group: {
+                _id: "$event",
+                totalAmount: { $sum: "$amount" },
+                ticketsSold: { $sum: 1 },
+                buyers: { $addToSet: "$user" },
+                lastPurchaseAt: { $max: "$paidAt" },
+            },
+        },
+        {
+            $project: {
+                totalAmount: 1,
+                ticketsSold: 1,
+                lastPurchaseAt: 1,
+                attendees: { $size: "$buyers" },
+            },
+        },
+    ]);
+    const byEvent = new Map(sales.map((s) => [String(s._id), s]));
+    const rows = events.map((e) => {
+        const s = byEvent.get(String(e._id));
+        return {
+            _id: e._id,
+            title: e.title,
+            status: e.status,
+            capacity: e.capacity || 0,
+            attendees: s?.attendees ?? 0,
+            ticketsSold: s?.ticketsSold ?? 0,
+            totalAmount: s?.totalAmount ?? 0,
+            lastPurchaseAt: s?.lastPurchaseAt ?? null,
+        };
+    });
+    return {
+        events: rows,
+        totals: {
+            totalAmount: rows.reduce((sum, r) => sum + r.totalAmount, 0),
+            eventCount: rows.length,
+            openEvents: rows.filter((r) => r.status === "open").length,
+            ticketsSold: rows.reduce((sum, r) => sum + r.ticketsSold, 0),
+        },
+    };
+};
 const isValidWebhookSignature = (rawBody, signature) => {
     if (!rawBody || !signature || !process.env.PAYSTACK_SECRET_KEY)
         return false;
@@ -145,6 +225,7 @@ module.exports = {
     initiatePayment,
     finalizePayment,
     getUserPayments,
+    getCreatorSalesSummary,
     isValidWebhookSignature,
 };
 //# sourceMappingURL=payment.service.js.map

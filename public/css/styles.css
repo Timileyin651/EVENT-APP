@@ -398,6 +398,10 @@ button, input { font: inherit; color: inherit; }
 
 .pay-panel { margin-top: 1rem; padding: 0; overflow: hidden; }
 .pay-panel .empty { margin: 1.25rem; }
+/* display:grid overrides the browser's [hidden] rule, so these two need their own. */
+.empty[hidden], .pay-summary[hidden] { display: none; }
+/* Creator totals run to six or seven figures; keep the headline number on one line. */
+.pay-total--compact .pay-total__value { font-size: clamp(1.5rem, 2.6vw, 1.9rem); }
 
 @media (max-width: 960px) {
   .pay-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
