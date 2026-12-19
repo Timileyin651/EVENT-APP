@@ -1,0 +1,63 @@
+<%- include('partials/head', { title: 'Payments' }) %>
+<body class="app">
+  <%- include('partials/sidebar', { active: 'payments' }) %>
+
+  <main class="main" id="main">
+    <div class="main__inner" id="payments-app">
+      <header class="page-head">
+        <h1>Payments</h1>
+        <p>Your ticket purchases and receipts.</p>
+      </header>
+
+      <p class="alert alert--ok" role="status" data-toast hidden></p>
+
+      <section class="pay-summary" aria-label="Payment summary" data-summary hidden>
+        <div class="pay-total">
+          <span class="pay-total__label">Total paid</span>
+          <span class="pay-total__value" data-total>—</span>
+        </div>
+        <div class="pay-stat" style="color: var(--ok)">
+          <span class="pay-stat__label"><span class="pay-dot" aria-hidden="true"></span>Paid</span>
+          <span class="pay-stat__value" style="color: var(--ink)" data-count-success>0</span>
+        </div>
+        <div class="pay-stat" style="color: var(--g-start)">
+          <span class="pay-stat__label"><span class="pay-dot" aria-hidden="true"></span>Pending</span>
+          <span class="pay-stat__value" style="color: var(--ink)" data-count-pending>0</span>
+        </div>
+        <div class="pay-stat" style="color: var(--danger)">
+          <span class="pay-stat__label"><span class="pay-dot" aria-hidden="true"></span>Failed or cancelled</span>
+          <span class="pay-stat__value" style="color: var(--ink)" data-count-failed>0</span>
+        </div>
+      </section>
+
+      <section class="panel pay-panel panel--spaced" aria-label="Your payments">
+        <p class="alert alert--error" role="alert" data-history-alert hidden></p>
+        <div class="table-wrap" data-history-table hidden>
+          <table class="table table--stack">
+            <thead>
+              <tr>
+                <th scope="col">Event</th>
+                <th scope="col">Email</th>
+                <th scope="col">Reference</th>
+                <th scope="col" class="num">Amount</th>
+                <th scope="col">Currency</th>
+                <th scope="col">Status</th>
+                <th scope="col">Paid at</th>
+              </tr>
+            </thead>
+            <tbody data-history-body></tbody>
+          </table>
+        </div>
+        <%- include('partials/empty', {
+          heading: 'No payments yet',
+          text: 'Buy a ticket from Available events and your receipt will be listed here.',
+          cta: { href: '/events', label: 'Browse available events' }
+        }) %>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/shell.js" defer></script>
+  <script src="/js/payments.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,651 @@
+{"level":"error","timestamp":"2026-12-16T00:05:58.636Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:06:46.235Z"}
+{"level":"error","timestamp":"2026-12-16T00:07:30.672Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:09:42.639Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:10:20.556Z"}
+{"level":"error","timestamp":"2026-12-16T00:10:27.515Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:10:51.780Z"}
+{"level":"error","timestamp":"2026-12-16T00:10:57.816Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:13:47.350Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:13:51.693Z"}
+{"level":"error","message":"registerUser: All fields are required","timestamp":"2026-12-16T00:14:05.597Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:14:05.842Z"}
+{"level":"error","message":"registerUser: All fields are required","timestamp":"2026-12-16T00:15:04.293Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:16:06.498Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:16:26.147Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:16:50.288Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:16:56.638Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:17:01.966Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:17:14.559Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:17:26.679Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:17:32.578Z"}
+{"level":"error","message":"Registration controller error A user with the given username is already registered","stack":"UserExistsError: A user with the given username is already registered\n    at schema.statics.register (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\passport-local-mongoose\\dist\\index.js:210:23)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async registerUser (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\auth.controller.js:23:22)","timestamp":"2026-12-16T00:17:34.953Z"}
+{"level":"error","message":"Registration controller error A user with the given username is already registered","stack":"UserExistsError: A user with the given username is already registered\n    at schema.statics.register (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\passport-local-mongoose\\dist\\index.js:210:23)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async registerUser (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\auth.controller.js:23:22)","timestamp":"2026-12-16T00:17:45.707Z"}
+{"level":"info","message":"registerUser: User: princess@gmail.com signed in","timestamp":"2026-12-16T00:17:54.500Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:19:11.207Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:19:17.639Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:19:36.999Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:19:48.887Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:20:41.202Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:20:49.599Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:21:19.290Z"}
+{"level":"info","message":"userLogout: null:user logged out successfully","timestamp":"2026-12-16T00:22:18.089Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:23:15.932Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:23:23.923Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:23:34.671Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T00:58:38.152Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T01:38:48.368Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:10:35.384Z"}
+{"level":"info","message":"registerUser: User: victortimileyin651@gmail.com signed in","timestamp":"2026-12-16T12:11:53.585Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:13:17.225Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:13:37.902Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:13:43.257Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:14:16.556Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:14:48.655Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:15:21.311Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:16:10.249Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:16:56.919Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:17:18.498Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:17:30.504Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:17:40.031Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:17:47.229Z"}
+{"level":"info","message":"registerUser: User: victortimileyin651@gmail.com signed in","timestamp":"2026-12-16T12:22:51.668Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-16T12:23:17.352Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-16T12:23:17.366Z"}
+{"level":"info","message":"registerUser: User: princess@gmail.com signed in","timestamp":"2026-12-16T12:24:28.463Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-16T12:31:50.065Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:38:45.425Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:42:43.810Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:44:00.810Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T12:44:20.586Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-16T12:57:48.000Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:01:47.062Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:01:59.871Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:02:06.003Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:02:08.985Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:02:16.370Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:02:20.834Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:02:30.169Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:18:34.536Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T13:52:49.830Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:09:57.127Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:10:54.181Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:14:26.215Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:16:17.130Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:16:28.578Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:16:34.070Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:16:40.293Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:16:53.959Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:17:09.896Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:17:14.350Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:18:03.504Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:18:09.581Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:18:17.889Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:18:52.745Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:19.621Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:23.564Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:30.423Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:34.200Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:37.749Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:19:43.194Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:21:12.819Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:21:23.081Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:21:39.273Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:21:44.250Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:21:49.793Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:22:33.098Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:22:38.266Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:22:43.495Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:22:48.554Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:23:11.592Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:23:21.426Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:23:24.785Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:23:38.106Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:23:43.951Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:00.552Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:09.849Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:15.825Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:22.045Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:25.866Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:33.217Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:38.280Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:24:52.450Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:25:00.239Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:25:07.192Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:25:13.735Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:25:27.888Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:25:57.301Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:26:08.832Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:26:15.897Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:26:23.151Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:26:48.449Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:27:25.595Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:27:39.687Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:05.616Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:09.220Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:18.757Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:39.748Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:45.238Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:28:49.803Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:29:05.838Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:29:32.595Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:29:39.909Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:29:44.018Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:30:11.857Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:30:28.605Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:30:34.221Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:01.131Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:11.999Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:20.903Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:32.338Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:49.542Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:32:53.193Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:04.559Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:15.740Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:19.397Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:28.926Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:32.138Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:55.956Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:33:59.358Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:07.724Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:15.866Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:34.259Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:45.250Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:53.811Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:34:57.957Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:35:03.802Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:35:41.898Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:35:48.402Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:07.436Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:17.486Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:21.164Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:32.300Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:39.595Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:43.158Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:50.244Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:36:59.655Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:09.531Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:16.895Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:20.028Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:23.597Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:36.147Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:41.136Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:50.357Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:37:58.601Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:38:02.320Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:38:09.663Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:38:17.154Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:38:20.726Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:39:44.947Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:39:49.613Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:27.128Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:30.641Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:36.094Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:39.222Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:45.435Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:51.009Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:40:59.136Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T14:43:29.295Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-16T18:32:32.985Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-16T22:17:46.194Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-16T22:17:55.899Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T12:51:14.687Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T12:51:34.248Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T13:23:41.167Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T13:34:07.575Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T13:45:05.543Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T13:50:20.550Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T13:56:14.784Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T13:57:43.574Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:20:25.702Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:24:23.291Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:24:29.639Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:26:19.998Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:27:34.197Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:28:06.089Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:28:47.559Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:30:30.795Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:31:21.218Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:31:48.529Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:34:44.442Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:35:18.341Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:35:50.581Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:36:03.711Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:36:19.937Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:36:29.208Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:37:00.321Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:37:09.587Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:37:20.726Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:37:26.567Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:37:42.428Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:38:02.838Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:38:11.816Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:38:24.724Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:38:50.278Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T14:41:43.805Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T14:42:10.847Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T14:42:10.857Z"}
+{"level":"info","message":"registerUser: User: test@gmail.com signed in","timestamp":"2026-12-17T14:42:53.413Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T14:43:07.644Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T14:43:07.648Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T14:43:16.964Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T14:47:35.586Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T14:47:35.633Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T14:47:45.011Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:55:29.845Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:55:53.108Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:56:07.729Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:56:12.589Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:56:16.313Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:56:22.010Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T14:59:15.836Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:23:42.173Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:23:55.065Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:24:09.716Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:24:15.124Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:24:20.646Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T15:24:34.870Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:00:19.877Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T16:01:07.285Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T16:01:38.598Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T16:01:38.646Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T16:02:02.951Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:07:51.626Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T16:08:09.781Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:10:21.991Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:10:46.856Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:20:45.942Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T16:38:07.680Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:16:51.963Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:17:21.950Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:17:41.144Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:17:52.456Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:18:00.918Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:18:13.858Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:18:46.532Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:21:02.088Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:05.182Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:12.363Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:16.581Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:19.724Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:36.086Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:45.378Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:22:48.621Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:23:09.856Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:31:48.289Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:31:52.309Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:32:01.005Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:33:52.992Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T17:37:26.528Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T17:37:26.555Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:37:36.365Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:43:27.716Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:45:51.841Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T17:45:58.802Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T17:45:58.811Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:46:14.508Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:47:08.613Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-17T17:47:16.345Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:47:32.936Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:48:55.113Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:48:59.531Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:03.495Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:06.453Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:10.642Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:16.100Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:20.071Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:26.192Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:49:48.805Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:51:01.821Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:51:12.866Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:51:21.049Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:51:36.843Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-17T17:51:38.744Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-17T17:51:38.763Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T17:51:54.088Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:52:38.188Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:52:45.451Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T17:53:54.646Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:02:40.791Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:04:35.567Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:04:44.518Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:33:40.690Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-17T18:36:06.962Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:38:26.286Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:38:35.851Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:38:41.461Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-17T18:38:47.710Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T07:25:27.632Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:00:56.689Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:01:31.262Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T13:01:47.030Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:01:58.336Z"}
+{"level":"error","message":"Socket disconnected","socketId":"LOg9ZCXeUJLqWvEUAAAA","timestamp":"2026-12-18T13:02:30.483Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:02:50.311Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:03:35.325Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:03:51.645Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:04:34.353Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:04:39.432Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:07:57.912Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:08:09.187Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:08:14.613Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:28:21.841Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:28:34.437Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:29:00.149Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:29:05.332Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:29:45.695Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:29:50.768Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T13:30:04.487Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:30:07.900Z"}
+{"level":"error","message":"Socket disconnected","socketId":"XbsYw4OhcWdKi6hHAAAA","timestamp":"2026-12-18T13:30:21.934Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:30:22.390Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:31:42.140Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:31:43.809Z"}
+{"level":"error","message":"Socket disconnected","socketId":"CpSxF8JpI-IM-wVEAAAA","timestamp":"2026-12-18T13:33:47.470Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:00.339Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:04.938Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:23.746Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:28.379Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:34.011Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:39:41.296Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:40:10.958Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:43:50.460Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T13:44:02.138Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:44:06.508Z"}
+{"level":"error","message":"Socket disconnected","socketId":"qbFjU1euaYXwh9MhAAAA","timestamp":"2026-12-18T13:44:16.889Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:44:18.787Z"}
+{"level":"error","message":"Socket disconnected","socketId":"F_qH1-61ltlcADVGAAAB","timestamp":"2026-12-18T13:44:24.818Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:44:25.077Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-18T13:44:32.103Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-18T13:44:32.111Z"}
+{"level":"error","message":"Socket disconnected","socketId":"g4aZEhbeGkswCQtUAAAC","timestamp":"2026-12-18T13:44:32.361Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-18T13:44:42.995Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:44:48.135Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:45:04.366Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:45:06.304Z"}
+{"level":"error","message":"Socket disconnected","socketId":"DoqaP4x6nNgow93CAAAA","timestamp":"2026-12-18T13:45:13.132Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:45:13.412Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-18T13:45:16.566Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-18T13:45:16.578Z"}
+{"level":"error","message":"Socket disconnected","socketId":"wUU8wPjHLKW9yZFnAAAB","timestamp":"2026-12-18T13:45:17.999Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T13:45:43.127Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:45:46.632Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:46:22.688Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:46:27.674Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:46:29.074Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:46:30.911Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:46:33.334Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:47:35.317Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:47:36.889Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:47:43.307Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:47:44.324Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T13:47:51.319Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T13:47:53.019Z"}
+{"level":"error","message":"Socket disconnected","socketId":"waldWYwOlG9_V0ndAAAA","timestamp":"2026-12-18T14:18:44.008Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T14:19:10.547Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:19:14.288Z"}
+{"level":"error","message":"Socket disconnected","socketId":"CCC92fOjCOfMKKOeAAAB","timestamp":"2026-12-18T14:19:42.828Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:19:43.052Z"}
+{"level":"error","message":"Socket disconnected","socketId":"7qYqVaIaNkbX9WlZAAAC","timestamp":"2026-12-18T14:19:45.481Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:20:01.739Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-18T14:20:06.423Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-18T14:20:06.435Z"}
+{"level":"error","message":"Socket disconnected","socketId":"PZG5lz1VxVtKkQHLAAAD","timestamp":"2026-12-18T14:20:06.713Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T14:20:16.823Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:20:20.294Z"}
+{"level":"error","message":"Socket disconnected","socketId":"rol4D0TtXk9A4tKrAAAE","timestamp":"2026-12-18T14:21:24.130Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:21:24.710Z"}
+{"level":"error","message":"Socket disconnected","socketId":"kr9TwAJIwqVLd0VIAAAF","timestamp":"2026-12-18T14:21:28.853Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:21:29.329Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:21:38.506Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:21:40.622Z"}
+{"level":"error","message":"Socket disconnected","socketId":"EY32y2tmvFuW5gaAAAAA","timestamp":"2026-12-18T14:21:42.665Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:21:43.230Z"}
+{"level":"error","message":"Socket disconnected","socketId":"rZG1CnE6tSQmMyE-AAAB","timestamp":"2026-12-18T14:21:48.347Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:21:48.886Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:22:27.818Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:22:32.785Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:23:17.316Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:23:19.161Z"}
+{"level":"error","message":"Socket disconnected","socketId":"7WFhMbfJ4CqMeo6sAAAA","timestamp":"2026-12-18T14:23:56.876Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:23:57.536Z"}
+{"level":"error","message":"Socket disconnected","socketId":"AXB1q8NkCVFbnpMZAAAB","timestamp":"2026-12-18T14:24:07.974Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:24:08.499Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:29:25.422Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:29:27.936Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:29:33.299Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:29:36.042Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:30:51.706Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:30:53.358Z"}
+{"level":"error","message":"Socket disconnected","socketId":"vGo8vLrUABgOw6kOAAAA","timestamp":"2026-12-18T14:35:05.167Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T14:35:17.938Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:35:21.266Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:20.198Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:20.301Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:22.525Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:24.558Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:27.064Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:31.814Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:35.386Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:35.499Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:37.292Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:42.341Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:42.557Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:44.154Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:46.906Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:48.904Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T14:36:58.019Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T14:36:59.862Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T18:03:04.881Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:03:06.073Z"}
+{"level":"error","message":"Socket disconnected","socketId":"i2y7n14B5dPZtU-cAAAA","timestamp":"2026-12-18T18:03:51.109Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T18:04:39.217Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T18:11:06.075Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:11:08.909Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:13:17.358Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-18T18:13:25.566Z"}
+{"level":"error","message":"Socket disconnected","socketId":"uPY1BaaD7ucuF10FAAAA","timestamp":"2026-12-18T18:18:02.150Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-18T18:18:14.381Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:18:17.805Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-18T18:18:22.314Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-18T18:18:22.318Z"}
+{"level":"error","message":"Socket disconnected","socketId":"E1wlh69BW7FuOjUoAAAB","timestamp":"2026-12-18T18:18:22.535Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-18T18:18:29.311Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:18:32.030Z"}
+{"level":"error","message":"Socket disconnected","socketId":"VGZlgWPL6qN5r2rJAAAC","timestamp":"2026-12-18T18:18:35.568Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:18:40.165Z"}
+{"level":"error","message":"Socket disconnected","socketId":"ZaOyH5s128J_Qp3wAAAD","timestamp":"2026-12-18T18:18:43.023Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:18:51.639Z"}
+{"level":"error","message":"Socket disconnected","socketId":"QQNMxrmxGkVOiE_IAAAE","timestamp":"2026-12-18T18:18:52.828Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:19:02.201Z"}
+{"level":"error","message":"Socket disconnected","socketId":"_jgLdQ9eiZiApsHIAAAF","timestamp":"2026-12-18T18:23:01.559Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:23:06.157Z"}
+{"level":"error","message":"Socket disconnected","socketId":"_FSniWVN5nBXioTVAAAG","timestamp":"2026-12-18T18:23:07.547Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T18:28:41.335Z"}
+{"level":"error","message":"Socket disconnected","socketId":"NzpHYDecDKDTpf8fAAAH","timestamp":"2026-12-18T18:28:43.549Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T19:53:39.319Z"}
+{"level":"error","message":"Socket disconnected","socketId":"KUZz65Tu0ovCU2PIAAAI","timestamp":"2026-12-18T20:50:37.964Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-18T20:50:39.978Z"}
+{"level":"error","message":"Socket disconnected","socketId":"80SlbzBY85rO2oJoAAAJ","timestamp":"2026-12-18T20:50:42.809Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-19T11:01:39.330Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:16:00.633Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:16:04.189Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:16:38.429Z"}
+{"level":"info","message":"Connected $socket.id","timestamp":"2026-12-19T11:19:51.467Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T11:20:20.051Z"}
+{"level":"info","message":"Connected fx6hJpXvW_akj_zyAAAA","timestamp":"2026-12-19T11:26:03.278Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T11:26:11.398Z"}
+{"level":"info","message":"Connected dIt-v3nAPheMR9z-AAAA","timestamp":"2026-12-19T11:26:34.266Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T11:26:44.471Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:29:47.607Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:29:55.541Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:30:00.300Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:30:24.808Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:30:28.196Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:30:57.172Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:34:52.511Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.blogcluster.qdtehux.mongodb.net","level":"error","message":"Error connecting to MongoDB querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.blogcluster.qdtehux.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:295:17)","syscall":"querySrv","timestamp":"2026-12-19T11:35:02.056Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T11:36:56.254Z"}
+{"level":"info","message":"Connected ul9MjxoJ_2q5GsP8AAAA","timestamp":"2026-12-19T11:37:28.381Z"}
+{"level":"info","message":"Connected ULcdC8cgVKxQAMeOAAAA","timestamp":"2026-12-19T12:00:55.318Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:00:56.626Z"}
+{"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB Server selection timed out after 30000 ms","reason":{"commonWireVersion":25,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":30,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":8,"t":1797681822}},"signature":{"hash":{"$binary":{"base64":"3owxNqvyF6N0y8bWPHjNvyNnYG8=","subType":"00"}},"keyId":7663177552575332000}},"address":"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":21950,"lastWriteDate":{"$date":"2026-12-19T12:03:42Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","minRoundTripTime":5406,"minWireVersion":0,"passives":[],"primary":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","roundTripTime":5406,"setName":"atlas-6hch4x-shard-0","setVersion":236,"tags":{"availabilityZone":"use1-az2","cacheState":"READY","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"US_EAST_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":8,"processId":{"$oid":"6b22d76a0e1dcbfc9e3cbda9"}},"type":"RSSecondary"},"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":25,"t":1797681829}},"signature":{"hash":{"$binary":{"base64":"XMAeJE/nwglEognX4UpSBRzMISQ=","subType":"00"}},"keyId":7663177552575332000}},"address":"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":28785,"lastWriteDate":{"$date":"2026-12-19T12:03:49Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","minRoundTripTime":3860,"minWireVersion":0,"passives":[],"primary":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","roundTripTime":3860,"setName":"atlas-6hch4x-shard-0","setVersion":236,"tags":{"availabilityZone":"use1-az4","cacheState":"READY","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"US_EAST_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":5,"processId":{"$oid":"6b22da96e61f755ea7344d8a"}},"type":"RSSecondary"},"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017":{"$clusterTime":null,"address":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":[],"iscryptd":false,"lastUpdateTime":1593,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-6hch4x-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"stack":"MongoServerSelectionError: Server selection timed out after 30000 ms\n    at Topology.selectServer (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\sdam\\topology.js:350:38)\n    at async Topology._connect (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\sdam\\topology.js:222:28)\n    at async Topology.connect (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\sdam\\topology.js:173:13)\n    at async topologyConnect (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\mongo_client.js:259:17)\n    at async MongoClient._connect (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\mongo_client.js:272:13)\n    at async MongoClient.connect (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\mongo_client.js:197:13)\n    at async NativeConnection.createClient (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:348:3)","timestamp":"2026-12-19T12:03:52.355Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:04:20.298Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:07:43.618Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:14:59.329Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:17:07.834Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:17:14.496Z"}
+{"level":"info","message":"Connected MrMRorxtdvoYYStgAAAA","timestamp":"2026-12-19T12:17:22.061Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:17:32.347Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:17:43.721Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:18:35.182Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-19T12:21:05.406Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:21:33.194Z"}
+{"level":"info","message":"Connected pzg353xnv3euNMRGAAAA","timestamp":"2026-12-19T12:21:45.337Z"}
+{"level":"error","message":"Socket disconnected","socketId":"pzg353xnv3euNMRGAAAA","timestamp":"2026-12-19T12:22:27.729Z"}
+{"level":"info","message":"Connected BEXhcgMnh_dh0HxFAAAB","timestamp":"2026-12-19T12:22:29.521Z"}
+{"level":"error","message":"Socket disconnected","socketId":"BEXhcgMnh_dh0HxFAAAB","timestamp":"2026-12-19T12:22:51.266Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:23:15.976Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:23:37.649Z"}
+{"level":"info","message":"Connected TfcHTUtduu_QMXqvAAAA","timestamp":"2026-12-19T12:23:46.547Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:24:16.058Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:24:20.451Z"}
+{"level":"error","message":"Socket disconnected","socketId":"TfcHTUtduu_QMXqvAAAA","timestamp":"2026-12-19T12:24:26.255Z"}
+{"level":"info","message":"Connected wo99FHmqI6o1tB7lAAAB","timestamp":"2026-12-19T12:24:29.100Z"}
+{"level":"error","message":"Socket disconnected","socketId":"wo99FHmqI6o1tB7lAAAB","timestamp":"2026-12-19T12:25:12.791Z"}
+{"level":"info","message":"Connected aOgTxw4FD5cXHk8KAAAC","timestamp":"2026-12-19T12:25:16.273Z"}
+{"level":"error","message":"Socket disconnected","socketId":"aOgTxw4FD5cXHk8KAAAC","timestamp":"2026-12-19T12:26:42.908Z"}
+{"level":"info","message":"Connected iaFPbIdw0YVGWRyMAAAD","timestamp":"2026-12-19T12:26:49.178Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","timestamp":"2026-12-19T12:26:59.330Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:28:12.427Z"}
+{"level":"info","message":"Connected L17vNdUFhfa-dUodAAAA","timestamp":"2026-12-19T12:28:22.256Z"}
+{"level":"info","message":"Connected nxyLtFECwGTn0pVeAAAA","timestamp":"2026-12-19T12:29:11.384Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:29:12.527Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:29:51.142Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:30:15.437Z"}
+{"level":"info","message":"Connected bKVvb6i8frSeM7EgAAAA","timestamp":"2026-12-19T12:30:32.820Z"}
+{"level":"error","message":"payTicket error paymentService.initiatePayment is not a function","stack":"TypeError: paymentService.initiatePayment is not a function\n    at payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:45)\n    at Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:19)\n    at Socket.emit (node:events:509:28)\n    at Socket.emitUntyped (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\socket.io\\dist\\typed-events.js:69:22)\n    at C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\socket.io\\dist\\socket.js:693:39\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2026-12-19T12:30:39.625Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:33:34.773Z"}
+{"level":"info","message":"Connected lMpmj039ZgeNUET-AAAA","timestamp":"2026-12-19T12:33:49.018Z"}
+{"level":"error","message":"Socket disconnected","socketId":"lMpmj039ZgeNUET-AAAA","timestamp":"2026-12-19T12:33:53.339Z"}
+{"level":"info","message":"Connected RuH9IHop98hDmhSxAAAB","timestamp":"2026-12-19T12:33:57.105Z"}
+{"level":"error","timestamp":"2026-12-19T12:33:58.220Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T12:33:58.866Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T12:33:58.879Z"}
+{"level":"error","message":"Socket disconnected","socketId":"RuH9IHop98hDmhSxAAAB","timestamp":"2026-12-19T12:34:06.555Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:34:24.666Z"}
+{"level":"info","message":"Connected OAeef5aCeST9BScwAAAC","timestamp":"2026-12-19T12:34:40.319Z"}
+{"level":"error","message":"payTicket error Event.findById is not a function","stack":"TypeError: Event.findById is not a function\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:23:31)\n    at payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:45)\n    at Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:19)\n    at Socket.emit (node:events:509:28)\n    at Socket.emitUntyped (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\socket.io\\dist\\typed-events.js:69:22)\n    at C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\socket.io\\dist\\socket.js:693:39\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2026-12-19T12:34:46.113Z"}
+{"level":"info","message":"Connected r_GQX2YKed7k5OAeAAAA","timestamp":"2026-12-19T12:39:26.287Z"}
+{"level":"info","message":"Connected dkJ0xNupbZNZHea9AAAA","timestamp":"2026-12-19T12:39:31.256Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:39:39.816Z"}
+{"level":"error","message":"Socket disconnected","socketId":"dkJ0xNupbZNZHea9AAAA","timestamp":"2026-12-19T12:40:19.766Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:41:07.463Z"}
+{"level":"info","message":"Connected RkUp_ZUolHMCAamvAAAB","timestamp":"2026-12-19T12:41:50.816Z"}
+{"level":"error","message":"payTicket error Payment.exists is not a function","stack":"TypeError: Payment.exists is not a function\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:37:39)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T12:42:05.533Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-19T12:45:03.502Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:45:40.542Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:47:09.587Z"}
+{"level":"info","message":"Connected U1xPglp6tIXqW3bUAAAA","timestamp":"2026-12-19T12:47:18.360Z"}
+{"level":"error","message":"payTicket error Payment validation failed: currency: `NGN` is not a valid enum value for path `currency`.","stack":"ValidationError: Payment validation failed: currency: `NGN` is not a valid enum value for path `currency`.\n    at model.validate (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongoose\\lib\\document.js:2860:36)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async model.$__save (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongoose\\lib\\model.js:403:7)\n    at async maybeTracedSave (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongoose\\lib\\model.js:685:7)\n    at async model.create (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongoose\\lib\\model.js:2826:5)\n    at async Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:46:21)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T12:47:31.565Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB Socket 'secureConnect' timed out after 30525ms (connectTimeoutMS: 30000)","stack":"MongoNetworkTimeoutError: Socket 'secureConnect' timed out after 30525ms (connectTimeoutMS: 30000)\n    at TLSSocket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connect.js:316:20)\n    at Object.onceWrapper (node:events:630:28)\n    at TLSSocket.emit (node:events:509:28)\n    at Socket._onTimeout (node:net:611:8)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)","timestamp":"2026-12-19T12:49:24.322Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T12:50:33.889Z"}
+{"level":"info","message":"Connected R9RxYnyzonyXlmkNAAAA","timestamp":"2026-12-19T12:50:49.034Z"}
+{"level":"error","message":"Socket disconnected","socketId":"R9RxYnyzonyXlmkNAAAA","timestamp":"2026-12-19T12:51:02.041Z"}
+{"level":"info","message":"Connected G3Y9FH3FZYaSmmPYAAAB","timestamp":"2026-12-19T12:51:09.866Z"}
+{"level":"error","message":"initiatePayment: Paystack initialization failed fetch failed","reference":"EVT-1797684675428-b5f921c1f1bd","timestamp":"2026-12-19T12:51:28.452Z"}
+{"level":"error","message":"payTicket error Unable to start payment. Please try again.","stack":"Error: Unable to start payment. Please try again.\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:74:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T12:51:28.462Z"}
+{"level":"error","message":"initiatePayment: Paystack initialization failed fetch failed","reference":"EVT-1797684692289-e57f50eb4b26","timestamp":"2026-12-19T12:51:44.985Z"}
+{"level":"error","message":"payTicket error Unable to start payment. Please try again.","stack":"Error: Unable to start payment. Please try again.\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:74:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T12:51:44.988Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797684723053-7291795713d6","timestamp":"2026-12-19T12:52:07.480Z","userId":"6b22829a4f97dc6408c7d7cd"}
+{"level":"error","message":"Socket disconnected","socketId":"G3Y9FH3FZYaSmmPYAAAB","timestamp":"2026-12-19T12:52:19.227Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T12:54:11.530Z"}
+{"level":"info","message":"Connected Aa3kdJ_ndK8GLpABAAAC","timestamp":"2026-12-19T12:54:33.945Z"}
+{"level":"error","message":"initiatePayment: Paystack initialization failed fetch failed","reference":"EVT-1797684891863-287d3e0b1ab7","timestamp":"2026-12-19T12:55:03.741Z"}
+{"level":"error","message":"payTicket error Unable to start payment. Please try again.","stack":"Error: Unable to start payment. Please try again.\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:74:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T12:55:03.767Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797684920535-aa3bb2ae4fd2","timestamp":"2026-12-19T12:55:27.151Z","userId":"6b22829a4f97dc6408c7d7cd"}
+{"level":"error","message":"Socket disconnected","socketId":"Aa3kdJ_ndK8GLpABAAAC","timestamp":"2026-12-19T12:55:30.027Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:15:10.273Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:16:00.210Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:16:13.142Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:17:13.575Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:18:14.381Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-19T13:19:19.793Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:19:52.292Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T13:20:15.316Z"}
+{"level":"info","message":"Connected EpukHwXq8G5tdt91AAAA","timestamp":"2026-12-19T13:20:24.653Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797686440369-b33d5d47b7ef","timestamp":"2026-12-19T13:20:46.363Z","userId":"6b22829a4f97dc6408c7d7cd"}
+{"level":"error","message":"Socket disconnected","socketId":"EpukHwXq8G5tdt91AAAA","timestamp":"2026-12-19T13:20:48.839Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T13:26:56.529Z"}
+{"level":"info","message":"Connected ljhJ2-1-r0RsnGCYAAAB","timestamp":"2026-12-19T13:27:35.113Z"}
+{"level":"error","message":"Socket disconnected","socketId":"ljhJ2-1-r0RsnGCYAAAB","timestamp":"2026-12-19T13:27:43.374Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T13:27:50.161Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T13:27:50.171Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T13:28:00.133Z"}
+{"level":"info","message":"Connected JIbXHNzWs3MsBbciAAAC","timestamp":"2026-12-19T13:28:08.185Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797686893812-0ed7b7d05b35","timestamp":"2026-12-19T13:28:20.371Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"JIbXHNzWs3MsBbciAAAC","timestamp":"2026-12-19T13:28:22.062Z"}
+{"beforeHandshake":false,"cause":{"code":"ECONNRESET","errno":-4077,"syscall":"read"},"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB read ECONNRESET","stack":"MongoNetworkError: read ECONNRESET\n    at Connection.onSocketError (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:126:22)\n    at TLSSocket.emit (node:events:521:24)\n    at emitErrorNT (node:internal/streams/destroy:170:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)","timestamp":"2026-12-19T13:34:49.010Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:35:18.703Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T13:35:37.621Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T13:35:45.526Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T13:35:45.528Z"}
+{"level":"error","timestamp":"2026-12-19T13:35:46.651Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T13:35:57.504Z"}
+{"level":"info","message":"Connected 6CZzN7sgl697jHt1AAAA","timestamp":"2026-12-19T13:36:07.749Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797687371937-b239f1867e08","timestamp":"2026-12-19T13:36:14.383Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"6CZzN7sgl697jHt1AAAA","timestamp":"2026-12-19T13:36:18.365Z"}
+{"level":"info","message":"Connected 3n9XX0z0Y983PHHQAAAB","timestamp":"2026-12-19T13:36:36.531Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:38:07.981Z"}
+{"level":"info","message":"Connected WJE0XX_d9zl3NF1rAAAA","timestamp":"2026-12-19T13:38:19.823Z"}
+{"level":"error","message":"Socket disconnected","socketId":"WJE0XX_d9zl3NF1rAAAA","timestamp":"2026-12-19T13:39:02.132Z"}
+{"level":"info","message":"Connected PQT5ee4P_QAq4ZlIAAAB","timestamp":"2026-12-19T13:39:34.440Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:40:12.547Z"}
+{"level":"info","message":"Connected bh0G4Ex-7CHtv8CBAAAA","timestamp":"2026-12-19T13:40:31.524Z"}
+{"level":"error","message":"Socket disconnected","socketId":"bh0G4Ex-7CHtv8CBAAAA","timestamp":"2026-12-19T13:41:01.713Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T13:41:16.181Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T13:41:22.682Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T13:41:22.691Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T13:41:31.589Z"}
+{"level":"info","message":"Connected BlBf77gzWnxmTBSEAAAB","timestamp":"2026-12-19T13:41:46.423Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797687733376-05bc7b68023f","timestamp":"2026-12-19T13:42:19.962Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"BlBf77gzWnxmTBSEAAAB","timestamp":"2026-12-19T13:42:20.603Z"}
+{"level":"error","message":"verifyPayment error fetch failed","reference":"EVT-1797687733376-05bc7b68023f","timestamp":"2026-12-19T13:42:45.054Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T13:49:04.876Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T13:49:25.469Z"}
+{"level":"info","message":"Connected yRXyGgi6sIm6QwZ9AAAA","timestamp":"2026-12-19T13:52:53.607Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797688392025-822837baa9a9","timestamp":"2026-12-19T13:53:15.084Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797688403289-f62d9dd60a2a","timestamp":"2026-12-19T13:53:36.914Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"yRXyGgi6sIm6QwZ9AAAA","timestamp":"2026-12-19T13:53:47.686Z"}
+{"level":"info","message":"Connected ApXA09bquMgz7_cIAAAB","timestamp":"2026-12-19T13:53:51.117Z"}
+{"level":"error","message":"initiatePayment: Paystack initialization failed fetch failed","reference":"EVT-1797688439436-880e394f3449","timestamp":"2026-12-19T13:54:11.216Z"}
+{"level":"error","message":"payTicket error Unable to start payment. Please try again.","stack":"Error: Unable to start payment. Please try again.\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:71:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T13:54:11.219Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797688460803-bbb5239875d5","timestamp":"2026-12-19T13:54:23.285Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"ApXA09bquMgz7_cIAAAB","timestamp":"2026-12-19T13:54:25.186Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T13:54:58.216Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T13:55:12.348Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T13:55:12.356Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T13:55:29.846Z"}
+{"level":"info","message":"Connected OKdDr3lN4MUyzUMVAAAC","timestamp":"2026-12-19T13:55:49.565Z"}
+{"level":"error","message":"Socket disconnected","socketId":"OKdDr3lN4MUyzUMVAAAC","timestamp":"2026-12-19T13:55:51.384Z"}
+{"level":"info","message":"Connected fd0ndEXNFOcMdtIAAAAD","timestamp":"2026-12-19T13:57:29.569Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797688651614-d1e5847be462","timestamp":"2026-12-19T13:57:36.226Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"fd0ndEXNFOcMdtIAAAAD","timestamp":"2026-12-19T13:57:38.296Z"}
+{"level":"error","message":"verifyPayment error fetch failed","reference":"EVT-1797688651614-d1e5847be462","timestamp":"2026-12-19T13:57:59.468Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T14:00:32.891Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T14:01:47.622Z"}
+{"level":"info","message":"Connected pGSwKq2q6zVaKfI8AAAA","timestamp":"2026-12-19T14:02:14.033Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797688953086-6643a969aad3","timestamp":"2026-12-19T14:02:36.294Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"pGSwKq2q6zVaKfI8AAAA","timestamp":"2026-12-19T14:02:37.229Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T14:08:25.905Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T14:09:06.722Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T14:09:58.741Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T14:10:23.759Z"}
+{"level":"info","message":"Connected k94Om86ayw2WnXanAAAA","timestamp":"2026-12-19T14:10:33.762Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797689450635-381309acb6fc","timestamp":"2026-12-19T14:10:59.322Z","userId":"6b23f4eccf17e1750c905d75"}
+{"level":"error","message":"Socket disconnected","socketId":"k94Om86ayw2WnXanAAAA","timestamp":"2026-12-19T14:11:05.298Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-19T14:14:10.521Z"}
+{"level":"info","message":"Connected jhhLDmlxURQxW5s8AAAA","timestamp":"2026-12-19T14:14:33.167Z"}
+{"level":"error","message":"payTicket error You already have a ticket for this event","stack":"Error: You already have a ticket for this event\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:14:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:43:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-19T14:14:36.722Z"}
+{"level":"error","message":"Socket disconnected","socketId":"jhhLDmlxURQxW5s8AAAA","timestamp":"2026-12-19T14:29:03.602Z"}
+{"level":"info","message":"userLogin: user:test signed in successfully","timestamp":"2026-12-19T14:29:17.422Z"}

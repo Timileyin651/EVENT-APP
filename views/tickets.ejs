@@ -1,0 +1,24 @@
+<%- include('partials/head', { title: 'Tickets' }) %>
+<body class="app">
+  <%- include('partials/sidebar', { active: 'tickets' }) %>
+
+  <main class="main" id="main">
+    <div class="main__inner">
+      <header class="page-head">
+        <h1>Tickets</h1>
+        <p>Your tickets for events you’ve registered for.</p>
+      </header>
+      <section class="panel panel--spaced" aria-label="Your tickets">
+        <%- include('partials/empty', {
+          heading: 'You don’t have any tickets yet',
+          text: 'Register for an event and your ticket will appear here.',
+          cta: { href: '/events', label: 'Browse available events' }
+        }) %>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/shell.js" defer></script>
+  <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

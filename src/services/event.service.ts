@@ -1,0 +1,150 @@
+import { Types } from "mongoose";
+import Event from "../models/events.model";
+
+export class AppError extends Error {
+  status: number;
+  constructor(message: string, status = 400) {
+    super(message);
+    this.name = "AppError";
+    this.status = status;
+  }
+}
+
+// Only these fields can be set from a request body (blocks createdBy etc.)
+const EDITABLE = [
+  "title",
+  "description",
+  "location",
+  "startDate",
+  "endDate",
+  "price",
+  "capacity",
+  "coverImage",
+  "status",
+] as const;
+
+//extract only permitted fields
+function pickEditable(source: Record<string, any> = {}): Record<string, unknown> {
+
+  const editableFields: Record<string, unknown> = {};
+
+  for (const key of EDITABLE) {
+
+    // Skip fields that were not provided.
+    if (source[key] === undefined) {
+      continue;
+    }
+
+    // If coverImage is empty, set it to null.
+    if (key === "coverImage" && !source[key]) {
+      editableFields[key] = null;
+      continue;
+    }
+
+    // Copy the provided value.
+    editableFields[key] = source[key];
+  }
+
+  return editableFields;
+}
+
+function assertDates(start: unknown, end: unknown): void {
+  const s = new Date(start as string);
+  const e = new Date(end as string);
+  if (isNaN(s.getTime()) || isNaN(e.getTime())) {
+    throw new AppError("Start and end dates must be valid dates");
+  }
+  if (s >= e) throw new AppError("Event end date must be after the start date");
+}
+
+function assertId(id: string, label: string): void {
+  if (!Types.ObjectId.isValid(id)) throw new AppError(`Invalid ${label} ID`);
+}
+
+const escapeRegex = (s: string): string => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// CREATE
+export const createEvent = async (body: Record<string, any>, userId: string) => {
+  assertId(userId, "user");
+  const data = pickEditable(body);
+  assertDates(data.startDate, data.endDate);
+  return Event.create({ ...data, createdBy: userId });
+};
+
+// READ (all)
+export const getAllEvents = async () => Event.find().sort({ createdAt: -1 });
+
+// READ (one)
+export const getEventById = async (eventId: string) => {
+  assertId(eventId, "event");
+  const event = await Event.findById(eventId);
+  if (!event) throw new AppError("Event not found", 404);
+  return event;
+};
+
+// READ (search + filter + pagination)
+export interface EventSearch {
+  search?: string;
+  status?: string;
+  mine?: boolean;
+  page?: number;
+  limit?: number;
+}
+
+export const searchEvents = async (q: EventSearch, userId?: string) => {
+  const page = Math.max(1, Math.floor(q.page || 1));
+  const limit = Math.min(50, Math.max(1, Math.floor(q.limit || 9)));
+
+  const filter: Record<string, unknown> = {};
+  const term = q.search?.trim();
+  if (term) {
+    const rx = new RegExp(escapeRegex(term), "i");
+    filter.$or = [{ title: rx }, { location: rx }, { description: rx }];
+  }
+  if (q.status === "open" || q.status === "closed") filter.status = q.status;
+  if (q.mine && userId) filter.createdBy = userId;
+
+  const [items, totalItems] = await Promise.all([
+    Event.find(filter)
+      .sort({ startDate: 1 })
+      .skip((page - 1) * limit)
+      .limit(limit),
+    Event.countDocuments(filter),
+  ]);
+
+  return {
+    items,
+    pagination: {
+      currentPage: page,
+      pageSize: limit,
+      totalItems,
+      totalPages: Math.max(1, Math.ceil(totalItems / limit)),
+    },
+  };
+};
+
+// UPDATE (owner only)
+export const updateEvent = async (
+  eventId: string,
+  userId: string,
+  body: Record<string, any>,
+) => {
+  assertId(eventId, "event");
+  const event = await Event.findOne({ _id: eventId, createdBy: userId });
+  if (!event) throw new AppError("Event not found or you don't have permission", 404);
+
+  const data = pickEditable(body);
+  assertDates(data.startDate ?? event.startDate, data.endDate ?? event.endDate);
+
+  event.set(data);
+  await event.save(); // runs schema validators
+  return event;
+};
+
+// DELETE (owner only)
+export const deleteEvent = async (eventId: string, userId: string) => {
+  assertId(eventId, "event");
+  const event = await Event.findOneAndDelete({ _id: eventId, createdBy: userId });
+  if (!event) throw new AppError("Event not found or you don't have permission", 404);
+  return event;
+};
