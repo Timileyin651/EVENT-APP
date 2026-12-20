@@ -23,7 +23,6 @@ function registerTicketSocket(io: Server): void {
     //payment
     socket.on("user:payTicket", async (payload, callback) => {
       const user = (socket.request as any).user;
-      const request = socket.request as any;
       await payTicketHandler(user, payload, callback);
     });
 

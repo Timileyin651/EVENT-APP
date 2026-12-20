@@ -32,7 +32,7 @@ app.use('/event', eventRouter);
 app.use('/payment', paymentRouter);
 app.use('/ticket', ticketRouter);
 app.use('/', require('./routes/pages.route').pagesRouter);
-app.use((err, req, res, next) => {
+app.use((err, _req, res, _next) => {
     const status = err.status || (err.name === 'ValidationError' || err.name === 'CastError' ? 400 : 500);
     if (status >= 500)
         logger.error(err);

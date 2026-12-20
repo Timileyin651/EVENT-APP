@@ -43,7 +43,7 @@ const createEventController = async (
 
 // GET ALL EVENTS
 const getAllEventsController = async (
-    req: Request,
+    _req: Request,
     res: Response,
     next: NextFunction
 ): Promise<void> => {

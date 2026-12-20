@@ -68,7 +68,7 @@ app.use('/ticket', ticketRouter);
 // })
 app.use('/', require('./routes/pages.route').pagesRouter);
 
-app.use((err:any, req:Request, res:Response, next: NextFunction): void => {
+app.use((err:any, _req:Request, res:Response, _next: NextFunction): void => {
   const status = err.status || (err.name === 'ValidationError' || err.name === 'CastError' ? 400 :500);
   if(status >= 500) logger.error(err)
   res.status(status).json({

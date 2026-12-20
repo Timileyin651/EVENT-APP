@@ -1,7 +1,6 @@
 require("dotenv").config();
 
 import { Request, Response, NextFunction } from "express";
-import passport from "passport";
 // import { session } from "express-session";
 
 

@@ -18,7 +18,6 @@ function registerTicketSocket(io) {
         console.log("==================================");
         socket.on("user:payTicket", async (payload, callback) => {
             const user = socket.request.user;
-            const request = socket.request;
             await payTicketHandler(user, payload, callback);
         });
         socket.on("disconnect", () => {

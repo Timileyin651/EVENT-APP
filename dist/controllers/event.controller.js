@@ -24,7 +24,7 @@ const createEventController = async (req, res, next) => {
         next(error);
     }
 };
-const getAllEventsController = async (req, res, next) => {
+const getAllEventsController = async (_req, res, next) => {
     try {
         const events = await getAllEvents();
         res.status(200).json({

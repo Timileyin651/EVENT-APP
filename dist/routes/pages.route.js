@@ -7,7 +7,7 @@ const pagesRouter = express.Router();
 pagesRouter.get("/", (req, res) => {
     res.render("landing", { user: req.user });
 });
-pagesRouter.get("/signup", redirectIfAuthed, (req, res) => {
+pagesRouter.get("/signup", redirectIfAuthed, (_req, res) => {
     res.render("signup", { form: forms.signup, error: null });
 });
 pagesRouter.get("/login", redirectIfAuthed, (req, res) => {
@@ -17,7 +17,7 @@ pagesRouter.get("/login", redirectIfAuthed, (req, res) => {
         notice: req.query.reset ? "Password changed. Log in with your new password." : null,
     });
 });
-pagesRouter.get("/reset-password", (req, res) => {
+pagesRouter.get("/reset-password", (_req, res) => {
     res.render("reset-password", { form: forms.reset, error: null });
 });
 pagesRouter.get("/dashboard", ensureAuth, (req, res) => {

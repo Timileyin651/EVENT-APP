@@ -1,4 +1,4 @@
-import { Response, Request, Router } from "express";
+import { Response, Request} from "express";
 const express = require("express");
 const { forms } = require("../config/forms");
 const { ensureAuth, ensureCreator, redirectIfAuthed } = require("../middleware/ensure-auth");
@@ -11,7 +11,7 @@ pagesRouter.get("/", (req:Request, res:Response):void => {
   res.render("landing", { user: req.user });
 });
 
-pagesRouter.get("/signup", redirectIfAuthed, (req:Request, res:Response): void => {
+pagesRouter.get("/signup", redirectIfAuthed, (_req:Request, res:Response): void => {
   res.render("signup", { form: forms.signup, error: null });
 });
 
@@ -23,7 +23,7 @@ pagesRouter.get("/login", redirectIfAuthed, (req:Request, res:Response) => {
   });
 });
 
-pagesRouter.get("/reset-password", (req:Request, res:Response) => {
+pagesRouter.get("/reset-password", (_req:Request, res:Response) => {
   res.render("reset-password", { form: forms.reset, error: null });
 });
 
