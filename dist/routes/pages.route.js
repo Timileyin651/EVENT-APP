@@ -2,7 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const express = require("express");
 const { forms } = require("../config/forms");
-const { ensureAuth, redirectIfAuthed } = require("../middleware/ensure-auth");
+const { ensureAuth, ensureCreator, redirectIfAuthed } = require("../middleware/ensure-auth");
 const pagesRouter = express.Router();
 pagesRouter.get("/", (req, res) => {
     res.render("landing", { user: req.user });
@@ -31,6 +31,9 @@ pagesRouter.get("/tickets", ensureAuth, (req, res) => {
 });
 pagesRouter.get("/payments", ensureAuth, (req, res) => {
     res.render("payments", { user: req.user });
+});
+pagesRouter.get("/scan", ensureAuth, ensureCreator, (req, res) => {
+    res.render("scan", { user: req.user });
 });
 module.exports = { pagesRouter };
 //# sourceMappingURL=pages.route.js.map

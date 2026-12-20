@@ -49,6 +49,16 @@ const UserSchema = new mongoose_1.Schema({
             'attendee'
         ],
         default: 'attendee'
+    },
+    fullName: {
+        type: String,
+        trim: true,
+        maxlength: 100
+    },
+    occupation: {
+        type: String,
+        trim: true,
+        maxlength: 100
     }
 });
 UserSchema.plugin(passportLocalMongoose.default);

@@ -10,10 +10,23 @@ const userModel = require('./models/users.model')
 const {userRouter} = require('./routes/user.route')
 const { eventRouter} = require('./routes/events.route')
 const  {paymentRouter}  = require('./routes/payment.route')
+const { ticketRouter } = require('./routes/ticket.route')
 const sessionMiddleware = require('./config/session')
 
 const app: Express = express();
 app.use(express.static(path.join(__dirname,"..", "public")));
+
+// app.use(express.static(path.join(__dirname, '..', "node_modules/html5-qrcode")))
+
+// app.use("/vendor/html5-qrcode", express.static(path.join(__dirname, "../")));
+app.use("/vendor/html5-qrcode", express.static(path.join(__dirname, "../node_modules/html5-qrcode")));
+
+// Browser build of html-to-image (turns the ticket on screen into a PNG). Only its dist
+// folder is exposed, and it is served from node_modules so it always matches the installed version.
+app.use(
+    "/vendor/html-to-image",
+    express.static(path.join(__dirname, "..", "node_modules", "html-to-image", "dist"))
+);
 
 app.use(sessionMiddleware);
 
@@ -44,6 +57,9 @@ app.use('/event', eventRouter);
 
 // //payment
 app.use('/payment', paymentRouter);
+
+// //ticket
+app.use('/ticket', ticketRouter);
 
 // app.get('/', (req: Request,res: Response<{message: string}>): void => {
 //     res.json({

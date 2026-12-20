@@ -6,7 +6,9 @@ const passportLocalMongoose = require('passport-local-mongoose');
 interface IUser extends Document{
     username: string,
     email:string,
-    role: 'creator' | 'attendee'
+    role: 'creator' | 'attendee',
+    fullName?: string,
+    occupation?: string
 }
 
 const UserSchema: Schema  = new Schema({
@@ -23,8 +25,20 @@ const UserSchema: Schema  = new Schema({
         'attendee'
         ],
         default: 'attendee'
+    },
+    // Both are optional on purpose: existing users don't have them, and anything that
+    // displays them (the ticket) has to cope with a missing value.
+    fullName: {
+        type: String,
+        trim: true,
+        maxlength: 100
+    },
+    occupation: {
+        type: String,
+        trim: true,
+        maxlength: 100
     }
-    
+
 })
 
 //usermodel plugin

@@ -9,9 +9,12 @@ const userModel = require('./models/users.model');
 const { userRouter } = require('./routes/user.route');
 const { eventRouter } = require('./routes/events.route');
 const { paymentRouter } = require('./routes/payment.route');
+const { ticketRouter } = require('./routes/ticket.route');
 const sessionMiddleware = require('./config/session');
 const app = express();
 app.use(express.static(path.join(__dirname, "..", "public")));
+app.use("/vendor/html5-qrcode", express.static(path.join(__dirname, "../node_modules/html5-qrcode")));
+app.use("/vendor/html-to-image", express.static(path.join(__dirname, "..", "node_modules", "html-to-image", "dist")));
 app.use(sessionMiddleware);
 app.use(express.json({
     verify: (req, _res, buf) => { req.rawBody = buf; }
@@ -27,6 +30,7 @@ app.set("view engine", "ejs");
 app.use('/auth', userRouter);
 app.use('/event', eventRouter);
 app.use('/payment', paymentRouter);
+app.use('/ticket', ticketRouter);
 app.use('/', require('./routes/pages.route').pagesRouter);
 app.use((err, req, res, next) => {
     const status = err.status || (err.name === 'ValidationError' || err.name === 'CastError' ? 400 : 500);

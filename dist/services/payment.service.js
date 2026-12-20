@@ -7,6 +7,8 @@ const crypto = require("crypto");
 const mongoose_1 = require("mongoose");
 const events_model_1 = __importDefault(require("../models/events.model"));
 const payment_model_1 = __importDefault(require("../models/payment.model"));
+const tickets_model_1 = __importDefault(require("../models/tickets.model"));
+const ticket_service_1 = require("./ticket.service");
 const paystackService = require("./paystack.service");
 const logger = require("../utils/logger");
 const CURRENCY = "NGN";
@@ -21,6 +23,9 @@ function newReference() {
 const initiatePayment = async (user, eventId) => {
     if (!user?._id || !user.email)
         throw fail("Authentication required", 401);
+    if (user.role !== "attendee") {
+        throw fail("Only attendee accounts can buy tickets", 403);
+    }
     if (!eventId || !mongoose_1.Types.ObjectId.isValid(eventId))
         throw fail("Invalid event ID");
     const event = await events_model_1.default.findById(eventId);
@@ -81,14 +86,29 @@ const initiatePayment = async (user, eventId) => {
         throw fail("Unable to start payment. Please try again.", 502);
     }
 };
+const ensureTicket = async (payment) => {
+    if (!payment || payment.status !== "successful")
+        return;
+    try {
+        await (0, ticket_service_1.issueTicketForPayment)(payment._id);
+    }
+    catch (error) {
+        logger.error("finalizePayment: ticket issuance failed", {
+            reference: payment.reference,
+            message: error.message,
+        });
+    }
+};
 const finalizePayment = async (reference) => {
     if (!reference || typeof reference !== "string")
         throw fail("Missing payment reference");
     const payment = await payment_model_1.default.findOne({ reference });
     if (!payment)
         throw fail("Payment not found", 404);
-    if (payment.status === "successful")
+    if (payment.status === "successful") {
+        await ensureTicket(payment);
         return payment;
+    }
     const data = await paystackService.verifyTransaction(reference);
     if (data.status === "success") {
         const expectedKobo = Math.round(payment.amount * 100);
@@ -113,7 +133,9 @@ const finalizePayment = async (reference) => {
                 gatewayResponse: data.gateway_response ?? null,
             },
         }, { new: true });
-        return updated ?? (await payment_model_1.default.findOne({ reference }));
+        const settled = updated ?? (await payment_model_1.default.findOne({ reference }));
+        await ensureTicket(settled);
+        return settled;
     }
     let status = "pending";
     if (data.status === "failed" ||
@@ -158,35 +180,49 @@ const getCreatorSalesSummary = async (creatorId) => {
     if (events.length === 0) {
         return {
             events: [],
-            totals: { totalAmount: 0, eventCount: 0, openEvents: 0, ticketsSold: 0 },
+            totals: {
+                totalAmount: 0,
+                eventCount: 0,
+                openEvents: 0,
+                ticketsSold: 0,
+                ticketsScanned: 0,
+            },
         };
     }
-    const sales = await payment_model_1.default.aggregate([
-        {
-            $match: {
-                event: { $in: events.map((e) => e._id) },
-                status: "successful",
+    const eventIds = events.map((e) => e._id);
+    const [sales, scans] = await Promise.all([
+        payment_model_1.default.aggregate([
+            {
+                $match: {
+                    event: { $in: eventIds },
+                    status: "successful",
+                },
             },
-        },
-        {
-            $group: {
-                _id: "$event",
-                totalAmount: { $sum: "$amount" },
-                ticketsSold: { $sum: 1 },
-                buyers: { $addToSet: "$user" },
-                lastPurchaseAt: { $max: "$paidAt" },
+            {
+                $group: {
+                    _id: "$event",
+                    totalAmount: { $sum: "$amount" },
+                    ticketsSold: { $sum: 1 },
+                    buyers: { $addToSet: "$user" },
+                    lastPurchaseAt: { $max: "$paidAt" },
+                },
             },
-        },
-        {
-            $project: {
-                totalAmount: 1,
-                ticketsSold: 1,
-                lastPurchaseAt: 1,
-                attendees: { $size: "$buyers" },
+            {
+                $project: {
+                    totalAmount: 1,
+                    ticketsSold: 1,
+                    lastPurchaseAt: 1,
+                    attendees: { $size: "$buyers" },
+                },
             },
-        },
+        ]),
+        tickets_model_1.default.aggregate([
+            { $match: { event: { $in: eventIds }, status: "used" } },
+            { $group: { _id: "$event", ticketsScanned: { $sum: 1 } } },
+        ]),
     ]);
     const byEvent = new Map(sales.map((s) => [String(s._id), s]));
+    const scannedByEvent = new Map(scans.map((s) => [String(s._id), s.ticketsScanned]));
     const rows = events.map((e) => {
         const s = byEvent.get(String(e._id));
         return {
@@ -196,6 +232,7 @@ const getCreatorSalesSummary = async (creatorId) => {
             capacity: e.capacity || 0,
             attendees: s?.attendees ?? 0,
             ticketsSold: s?.ticketsSold ?? 0,
+            ticketsScanned: scannedByEvent.get(String(e._id)) ?? 0,
             totalAmount: s?.totalAmount ?? 0,
             lastPurchaseAt: s?.lastPurchaseAt ?? null,
         };
@@ -207,6 +244,7 @@ const getCreatorSalesSummary = async (creatorId) => {
             eventCount: rows.length,
             openEvents: rows.filter((r) => r.status === "open").length,
             ticketsSold: rows.reduce((sum, r) => sum + r.ticketsSold, 0),
+            ticketsScanned: rows.reduce((sum, r) => sum + r.ticketsScanned, 0),
         },
     };
 };

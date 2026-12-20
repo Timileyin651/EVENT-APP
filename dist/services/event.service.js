@@ -6,6 +6,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.deleteEvent = exports.updateEvent = exports.searchEvents = exports.getEventById = exports.getAllEvents = exports.createEvent = exports.AppError = void 0;
 const mongoose_1 = require("mongoose");
 const events_model_1 = __importDefault(require("../models/events.model"));
+const payment_model_1 = __importDefault(require("../models/payment.model"));
 class AppError extends Error {
     status;
     constructor(message, status = 400) {
@@ -116,6 +117,13 @@ const updateEvent = async (eventId, userId, body) => {
 exports.updateEvent = updateEvent;
 const deleteEvent = async (eventId, userId) => {
     assertId(eventId, "event");
+    const owned = await events_model_1.default.exists({ _id: eventId, createdBy: userId });
+    if (!owned)
+        throw new AppError("Event not found or you don't have permission", 404);
+    const hasSales = await payment_model_1.default.exists({ event: eventId, status: "successful" });
+    if (hasSales) {
+        throw new AppError("This event has sold tickets, so it can't be deleted. Close it to stop new registrations instead.", 409);
+    }
     const event = await events_model_1.default.findOneAndDelete({ _id: eventId, createdBy: userId });
     if (!event)
         throw new AppError("Event not found or you don't have permission", 404);

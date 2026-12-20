@@ -5,9 +5,18 @@ const jwt = require("jsonwebtoken");
 const userModel = require("../models/users.model");
 const logger = require("../utils/logger");
 const JWT_SECRET = process.env.JWT_SECRET;
+const MAX_PROFILE_TEXT = 100;
+function cleanText(value) {
+    if (typeof value !== "string")
+        return undefined;
+    const trimmed = value.trim();
+    return trimmed ? trimmed : undefined;
+}
 async function registerUser(req, res) {
     try {
         const { username, email, password, role } = req.body ?? {};
+        const fullName = cleanText(req.body?.fullName);
+        const occupation = cleanText(req.body?.occupation);
         if (!username || !email || !password || !role) {
             logger.error("registerUser: All fields are required");
             res.status(400).json({
@@ -16,7 +25,21 @@ async function registerUser(req, res) {
             return;
         }
         ;
-        const user = await userModel.register(new userModel({ username, email, role }), password);
+        if (role === "attendee" && !occupation) {
+            logger.error("registerUser: occupation is required for attendees");
+            res.status(400).json({
+                error: "Occupation is required for attendees",
+            });
+            return;
+        }
+        if ((fullName && fullName.length > MAX_PROFILE_TEXT) ||
+            (occupation && occupation.length > MAX_PROFILE_TEXT)) {
+            res.status(400).json({
+                error: `Full name and occupation must be ${MAX_PROFILE_TEXT} characters or fewer`,
+            });
+            return;
+        }
+        const user = await userModel.register(new userModel({ username, email, role, fullName, occupation }), password);
         req.login(user, (error) => {
             if (error) {
                 logger.error("Unable to sign in", error);

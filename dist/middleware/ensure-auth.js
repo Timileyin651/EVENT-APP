@@ -11,11 +11,21 @@ function ensureAuth(req, res, next) {
     }
     return res.redirect("/login");
 }
+function ensureCreator(req, res, next) {
+    if (req.user?.role === "creator") {
+        return next();
+    }
+    if (req.accepts(["html", "json"]) === "json") {
+        res.status(403).json({ success: false, message: "Only event creators can do this." });
+        return;
+    }
+    return res.redirect("/dashboard");
+}
 function redirectIfAuthed(req, res, next) {
     if (req.isAuthenticated && req.isAuthenticated()) {
         return res.redirect("/dashboard");
     }
     return next();
 }
-module.exports = { ensureAuth, redirectIfAuthed };
+module.exports = { ensureAuth, ensureCreator, redirectIfAuthed };
 //# sourceMappingURL=ensure-auth.js.map

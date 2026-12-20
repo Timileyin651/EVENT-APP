@@ -104,6 +104,27 @@
   outline-offset: 3px;
 }
 
+/* Creator payments: Tickets sold and Tickets scanned side by side */
+/* Creator payments: Tickets sold and Tickets scanned side by side */
+.details--sales {
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0.75rem; /* row gap stays at the base .details 0.9rem */
+}
+.details--sales > div {
+  grid-column: 1 / -1; /* every other row stays full width, as before */
+}
+.details--sales > .details__half {
+  grid-column: auto; /* the two metrics sit side by side */
+}
+
+@media (max-width: 380px) {
+  .details--sales > .details__half {
+    grid-column: 1 / -1; /* stack on very narrow phones */
+  }
+}
+
+
+
 /* Modals */
 .modal { width: min(640px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: var(--radius-l); background: var(--surface); color: var(--ink); box-shadow: 0 40px 80px -30px rgba(26, 20, 64, 0.6); }
 .modal--small { width: min(440px, calc(100vw - 32px)); }
@@ -116,9 +137,17 @@
 .input--area { min-height: 110px; padding: 0.75rem 1rem; resize: vertical; line-height: 1.5; }
 select.input { appearance: auto; }
 
+
+
 @media (max-width: 520px) {
   .form__row { grid-template-columns: 1fr; }
   .tabs { width: 100%; }
   .tab { flex: 1; padding: 0 0.6rem; }
   .page-head--row .btn { width: 100%; }
+}
+
+@media (max-width: 380px) {
+  .details--sales > .details__half {
+    grid-column: 1 / -1; /* stack on very narrow phones */
+  }
 }

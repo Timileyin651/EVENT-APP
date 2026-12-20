@@ -1,5 +1,6 @@
 import { Types } from "mongoose";
 import Event from "../models/events.model";
+import Payment from "../models/payment.model";
 
 export class AppError extends Error {
   status: number;
@@ -141,9 +142,23 @@ export const updateEvent = async (
   return event;
 };
 
-// DELETE (owner only)
+// DELETE (owner only, and only while no tickets have been sold)
 export const deleteEvent = async (eventId: string, userId: string) => {
   assertId(eventId, "event");
+
+  // Ownership first, so a non-owner learns nothing about another creator's sales.
+  const owned = await Event.exists({ _id: eventId, createdBy: userId });
+  if (!owned) throw new AppError("Event not found or you don't have permission", 404);
+
+  // Deleting an event with paid tickets would leave attendees holding tickets for nothing.
+  const hasSales = await Payment.exists({ event: eventId, status: "successful" });
+  if (hasSales) {
+    throw new AppError(
+      "This event has sold tickets, so it can't be deleted. Close it to stop new registrations instead.",
+      409,
+    );
+  }
+
   const event = await Event.findOneAndDelete({ _id: eventId, createdBy: userId });
   if (!event) throw new AppError("Event not found or you don't have permission", 404);
   return event;

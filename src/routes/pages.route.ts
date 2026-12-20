@@ -1,7 +1,7 @@
 import { Response, Request, Router } from "express";
 const express = require("express");
 const { forms } = require("../config/forms");
-const { ensureAuth, redirectIfAuthed } = require("../middleware/ensure-auth");
+const { ensureAuth, ensureCreator, redirectIfAuthed } = require("../middleware/ensure-auth");
 const pagesRouter = express.Router();
 
 
@@ -42,6 +42,9 @@ pagesRouter.get("/tickets", ensureAuth, (req:Request, res:Response) => {
 
 pagesRouter.get("/payments", ensureAuth, (req:Request, res:Response) => {
   res.render("payments", { user: req.user });
+});
+pagesRouter.get("/scan", ensureAuth, ensureCreator, (req: Request, res: Response) => {
+  res.render("scan", { user: req.user });
 });
 
 module.exports = { pagesRouter };

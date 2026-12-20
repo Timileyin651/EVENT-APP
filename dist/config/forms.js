@@ -11,6 +11,15 @@ const username = {
     autocomplete: "username",
     required: true,
 };
+const fullName = {
+    name: "fullName",
+    label: "Full name",
+    type: "text",
+    autocomplete: "name",
+    autocapitalize: "words",
+    required: false,
+    hint: "Shown on your ticket. We’ll use your username if you leave this blank.",
+};
 const email = {
     name: "email",
     label: "Email address",
@@ -33,6 +42,15 @@ const role = {
     default: "attendee",
     required: true,
 };
+const occupation = {
+    name: "occupation",
+    label: "Occupation",
+    type: "text",
+    autocomplete: "organization-title",
+    autocapitalize: "words",
+    required: false,
+    hint: "Required for attendees. Shown on your ticket.",
+};
 const forms = {
     signup: {
         action: "/auth/signup",
@@ -41,9 +59,11 @@ const forms = {
         busyLabel: "Creating account…",
         fields: [
             username,
+            fullName,
             email,
             { ...password, autocomplete: "new-password", minlength: 8, hint: "Use at least 8 characters." },
             role,
+            occupation,
         ],
     },
     login: {

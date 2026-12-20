@@ -749,3 +749,124 @@
 {"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-19T16:09:07.781Z"}
 {"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-19T16:09:19.165Z"}
 {"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-19T16:09:19.171Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T17:20:29.491Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T17:38:18.779Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-20T18:47:22.331Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T18:52:45.160Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T18:53:26.842Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T18:55:07.239Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T18:55:07.254Z"}
+{"level":"info","message":"userLogin: user:boye signed in successfully","timestamp":"2026-12-20T18:55:34.734Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:01:12.385Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:01:53.748Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:02:24.024Z"}
+{"level":"info","message":"Connected EgJRjJ-tAYKylbh9AAAA","timestamp":"2026-12-20T19:06:50.435Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:07:01.505Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:07:01.518Z"}
+{"level":"error","message":"Socket disconnected","socketId":"EgJRjJ-tAYKylbh9AAAA","timestamp":"2026-12-20T19:07:01.594Z"}
+{"level":"info","message":"registerUser: User: olusola@gmail.com signed in","timestamp":"2026-12-20T19:07:37.538Z"}
+{"level":"info","message":"Connected 71RpaMyG6VUxb0wUAAAB","timestamp":"2026-12-20T19:07:44.440Z"}
+{"level":"error","message":"Socket disconnected","socketId":"71RpaMyG6VUxb0wUAAAB","timestamp":"2026-12-20T19:08:28.128Z"}
+{"level":"info","message":"Connected VIViwuPEaG7GFOvNAAAC","timestamp":"2026-12-20T19:08:58.470Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797793752018-5a458a6663c7","timestamp":"2026-12-20T19:09:16.804Z","userId":"6b2827766f1e8763a9789b10"}
+{"level":"error","message":"Socket disconnected","socketId":"VIViwuPEaG7GFOvNAAAC","timestamp":"2026-12-20T19:09:19.342Z"}
+{"eventId":"6b26abe1632be12367bdf73c","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b2827d86f1e8763a9789b11","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:09:39.975Z","userId":"6b2827766f1e8763a9789b10"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:11:05.562Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:11:05.576Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T19:11:22.992Z"}
+{"level":"info","message":"Connected Twv-i0WC1zfDg6sIAAAD","timestamp":"2026-12-20T19:11:36.305Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:11:55.787Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:11:55.793Z"}
+{"level":"error","message":"Socket disconnected","socketId":"Twv-i0WC1zfDg6sIAAAD","timestamp":"2026-12-20T19:11:55.857Z"}
+{"level":"info","message":"userLogin: user:sola signed in successfully","timestamp":"2026-12-20T19:12:09.782Z"}
+{"level":"info","message":"Connected lpqi5KdM3OCad8d7AAAE","timestamp":"2026-12-20T19:12:20.934Z"}
+{"level":"error","message":"payTicket error You already have a ticket for this event","stack":"Error: You already have a ticket for this event\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:15:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:47:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-20T19:12:25.522Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797793949819-7c8f1b706fe8","timestamp":"2026-12-20T19:12:35.609Z","userId":"6b2827766f1e8763a9789b10"}
+{"level":"error","message":"Socket disconnected","socketId":"lpqi5KdM3OCad8d7AAAE","timestamp":"2026-12-20T19:12:36.206Z"}
+{"eventId":"6b26aa58632be12367bdf738","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b28289d6f1e8763a9789b13","ticketId":"6b2828b06f1e8763a9789b14","timestamp":"2026-12-20T19:12:49.059Z","userId":"6b2827766f1e8763a9789b10"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:17:09.574Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB connection 1 to 89.192.8.222:27017 closed","stack":"MongoNetworkError: connection 1 to 89.192.8.222:27017 closed\n    at Connection.onClose (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connection.js:136:22)\n    at TLSSocket.emit (node:events:521:24)\n    at node:net:351:12\n    at TCP.done (node:internal/tls/wrap:752:7)","timestamp":"2026-12-20T19:17:45.072Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:18:24.635Z"}
+{"errorLabelSet":{},"level":"error","reason":{"commonWireVersion":25,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":30,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":2,"t":1797794299}},"signature":{"hash":{"$binary":{"base64":"FtJAfowhhqedCj34WvEYr7Qy/pE=","subType":"00"}},"keyId":7663177552575332000}},"address":"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":23578,"lastWriteDate":{"$date":"2026-12-20T19:18:19Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","minRoundTripTime":1393,"minWireVersion":0,"passives":[],"primary":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","roundTripTime":1393,"setName":"atlas-6hch4x-shard-0","setVersion":236,"tags":{"availabilityZone":"use1-az2","cacheState":"READY","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"US_EAST_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":8,"processId":{"$oid":"6b22d76a0e1dcbfc9e3cbda9"}},"type":"RSSecondary"},"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":15,"t":1797794300}},"signature":{"hash":{"$binary":{"base64":"uuSu8lwJRtxO7uodK2KnGSR/u5U=","subType":"00"}},"keyId":7663177552575332000}},"address":"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-6d0bdbx-shard-00-00.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":26549,"lastWriteDate":{"$date":"2026-12-20T19:18:20Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-6d0bdbx-shard-00-01.qdtehux.mongodb.net:27017","minRoundTripTime":435,"minWireVersion":0,"passives":[],"primary":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","roundTripTime":2541,"setName":"atlas-6hch4x-shard-0","setVersion":236,"tags":{"availabilityZone":"use1-az4","cacheState":"READY","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"US_EAST_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":5,"processId":{"$oid":"6b22da96e61f755ea7344d8a"}},"type":"RSSecondary"},"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017":{"$clusterTime":null,"address":"ac-6d0bdbx-shard-00-02.qdtehux.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":14884,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-6hch4x-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"timestamp":"2026-12-20T19:18:28.434Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:20:24.440Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:21:50.048Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:22:33.470Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:24:20.882Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:24:20.932Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T19:24:34.358Z"}
+{"creatorId":"6b22829a4f97dc6408c7d7cd","level":"warn","message":"checkInTicket: ticket scanned at the wrong event","scannedAtEventId":"6b26aa58632be12367bdf738","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:26:20.088Z"}
+{"creatorId":"6b22829a4f97dc6408c7d7cd","level":"warn","message":"checkInTicket: ticket scanned at the wrong event","scannedAtEventId":"6b26aa58632be12367bdf738","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:26:25.603Z"}
+{"creatorId":"6b22829a4f97dc6408c7d7cd","level":"warn","message":"checkInTicket: ticket scanned at the wrong event","scannedAtEventId":"6b26aa58632be12367bdf738","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:26:29.699Z"}
+{"creatorId":"6b22829a4f97dc6408c7d7cd","level":"warn","message":"checkInTicket: ticket scanned at the wrong event","scannedAtEventId":"6b26aa58632be12367bdf738","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:26:41.824Z"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b26abe1632be12367bdf73c","level":"info","message":"checkInTicket: checked in","ticketId":"6b2827f16f1e8763a9789b12","timestamp":"2026-12-20T19:26:48.541Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:28:38.415Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:28:38.450Z"}
+{"level":"info","message":"registerUser: User: bunmi2@gmail.com signed in","timestamp":"2026-12-20T19:29:10.777Z"}
+{"level":"info","message":"Connected 6Up-3DvF9EmNI5NCAAAA","timestamp":"2026-12-20T19:29:26.896Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797794978060-8841e8e835fd","timestamp":"2026-12-20T19:29:49.584Z","userId":"6b282c825969293d14089bce"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797794993262-bfa1a3fe5971","timestamp":"2026-12-20T19:29:58.775Z","userId":"6b282c825969293d14089bce"}
+{"level":"error","message":"Socket disconnected","socketId":"6Up-3DvF9EmNI5NCAAAA","timestamp":"2026-12-20T19:30:01.845Z"}
+{"eventId":"6b26aa58632be12367bdf738","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b282cb15969293d14089bd0","ticketId":"6b282cce5969293d14089bd1","timestamp":"2026-12-20T19:30:23.163Z","userId":"6b282c825969293d14089bce"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:31:36.017Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:31:36.023Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T19:32:00.960Z"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b26aa58632be12367bdf738","level":"info","message":"checkInTicket: checked in","ticketId":"6b282cce5969293d14089bd1","timestamp":"2026-12-20T19:32:27.020Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:33:27.588Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:33:27.594Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T19:33:38.386Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:36:14.615Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T19:37:49.938Z"}
+{"creatorId":"6b22829a4f97dc6408c7d7cd","level":"warn","message":"checkInTicket: ticket scanned at the wrong event","scannedAtEventId":"6b26abe1632be12367bdf73c","ticketId":"6b282cce5969293d14089bd1","timestamp":"2026-12-20T19:38:48.983Z"}
+{"level":"info","message":"Connected g-geF1ujaqz9wrFHAAAA","timestamp":"2026-12-20T19:43:46.539Z"}
+{"level":"error","timestamp":"2026-12-20T19:43:53.126Z"}
+{"level":"info","message":"userLogout: user logged out successfully","timestamp":"2026-12-20T19:43:53.442Z"}
+{"level":"error","path":"C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\views\\login.ejs","timestamp":"2026-12-20T19:43:53.450Z"}
+{"level":"error","message":"Socket disconnected","socketId":"g-geF1ujaqz9wrFHAAAA","timestamp":"2026-12-20T19:43:53.500Z"}
+{"level":"info","message":"userLogin: user:boye signed in successfully","timestamp":"2026-12-20T19:44:05.657Z"}
+{"level":"info","message":"Connected EUZiQUEuzCjPNsVYAAAB","timestamp":"2026-12-20T19:44:22.854Z"}
+{"level":"info","message":"userLogin: user:sanTimi signed in successfully","timestamp":"2026-12-20T19:44:33.816Z"}
+{"level":"error","message":"Socket disconnected","socketId":"EUZiQUEuzCjPNsVYAAAB","timestamp":"2026-12-20T19:45:05.714Z"}
+{"level":"info","message":"Connected xTVxLcLjF3CESlH-AAAC","timestamp":"2026-12-20T19:45:11.804Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797795915781-3a22f839c609","timestamp":"2026-12-20T19:45:21.418Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"xTVxLcLjF3CESlH-AAAC","timestamp":"2026-12-20T19:45:27.018Z"}
+{"eventId":"6b26aa58632be12367bdf738","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b28304b02a63cbf8127a222","ticketId":"6b28306d02a63cbf8127a223","timestamp":"2026-12-20T19:45:49.984Z","userId":"6b26ab0b632be12367bdf73a"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b26aa58632be12367bdf738","level":"info","message":"checkInTicket: checked in","ticketId":"6b28306d02a63cbf8127a223","timestamp":"2026-12-20T19:48:13.199Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:00:38.821Z"}
+{"level":"info","message":"Connected MFfMJ1wPXAsAkPiVAAAA","timestamp":"2026-12-20T20:02:08.248Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797796938275-199f97e20142","timestamp":"2026-12-20T20:02:23.844Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"MFfMJ1wPXAsAkPiVAAAA","timestamp":"2026-12-20T20:02:29.210Z"}
+{"level":"info","message":"Connected AwzQp33InlxNqcCwAAAB","timestamp":"2026-12-20T20:03:39.793Z"}
+{"level":"info","message":"Connected pZZ2IiGaoXtcEyYhAAAC","timestamp":"2026-12-20T20:04:20.754Z"}
+{"level":"error","message":"Socket disconnected","socketId":"AwzQp33InlxNqcCwAAAB","timestamp":"2026-12-20T20:04:22.975Z"}
+{"level":"error","message":"initiatePayment: Paystack initialization failed fetch failed","reference":"EVT-1797797066773-cdac2fce1a28","timestamp":"2026-12-20T20:04:38.252Z"}
+{"level":"error","message":"payTicket error Unable to start payment. Please try again.","stack":"Error: Unable to start payment. Please try again.\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:15:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:85:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-20T20:04:38.260Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797797078278-e1894149036c","timestamp":"2026-12-20T20:04:41.845Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"pZZ2IiGaoXtcEyYhAAAC","timestamp":"2026-12-20T20:04:47.387Z"}
+{"eventId":"6b26aa58632be12367bdf738","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b2834d63b433058abac53e2","ticketId":"6b2834f53b433058abac53e3","timestamp":"2026-12-20T20:05:09.533Z","userId":"6b26ab0b632be12367bdf73a"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b26aa58632be12367bdf738","level":"info","message":"checkInTicket: checked in","ticketId":"6b2834f53b433058abac53e3","timestamp":"2026-12-20T20:06:19.517Z"}
+{"beforeHandshake":false,"connectionGeneration":0,"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB Socket 'secureConnect' timed out after 30355ms (connectTimeoutMS: 30000)","stack":"MongoNetworkTimeoutError: Socket 'secureConnect' timed out after 30355ms (connectTimeoutMS: 30000)\n    at TLSSocket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\node_modules\\mongodb\\lib\\cmap\\connect.js:316:20)\n    at Object.onceWrapper (node:events:630:28)\n    at TLSSocket.emit (node:events:509:28)\n    at Socket._onTimeout (node:net:611:8)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)","timestamp":"2026-12-20T20:08:10.141Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:21:15.532Z"}
+{"level":"info","message":"Connected XWgjG-yWsXrYVoh_AAAA","timestamp":"2026-12-20T20:21:43.380Z"}
+{"level":"error","message":"payTicket error You already have a ticket for this event","stack":"Error: You already have a ticket for this event\n    at fail (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:16:17)\n    at Object.initiatePayment (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\services\\payment.service.js:48:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async payTicketHandler (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\controllers\\payment.controller.js:31:24)\n    at async Socket.<anonymous> (C:\\Users\\Victor.Otunuga\\Desktop\\ALT_AFRICA_JOURNEY\\ThirdSemesterStudy\\event_APP\\dist\\sockets\\ticket.socket.js:22:13)","timestamp":"2026-12-20T20:21:58.572Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797798126249-04ccad5d6980","timestamp":"2026-12-20T20:22:10.592Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"XWgjG-yWsXrYVoh_AAAA","timestamp":"2026-12-20T20:22:14.354Z"}
+{"eventId":"6b26abe1632be12367bdf73c","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b2838ee1ceb922a7013a881","ticketId":"6b2839191ceb922a7013a882","timestamp":"2026-12-20T20:22:50.418Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:29:03.465Z"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b26abe1632be12367bdf73c","level":"info","message":"checkInTicket: checked in","ticketId":"6b2839191ceb922a7013a882","timestamp":"2026-12-20T20:30:03.358Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:37:36.905Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:40:07.728Z"}
+{"level":"info","message":"Connected UvLoD5AegKYeQBz4AAAA","timestamp":"2026-12-20T20:40:39.649Z"}
+{"level":"error","message":"Socket disconnected","socketId":"UvLoD5AegKYeQBz4AAAA","timestamp":"2026-12-20T20:41:23.623Z"}
+{"level":"info","message":"Connected 384VyYvUPsh8FdtyAAAB","timestamp":"2026-12-20T20:41:31.510Z"}
+{"level":"info","message":"Connected 9U7S0b3GIEukhrXMAAAC","timestamp":"2026-12-20T20:42:37.774Z"}
+{"level":"error","message":"Socket disconnected","socketId":"384VyYvUPsh8FdtyAAAB","timestamp":"2026-12-20T20:43:52.032Z"}
+{"level":"info","message":"Connected 7Ud_eO3GTUTkPYPUAAAD","timestamp":"2026-12-20T20:43:56.681Z"}
+{"level":"error","message":"Socket disconnected","socketId":"9U7S0b3GIEukhrXMAAAC","timestamp":"2026-12-20T20:44:15.569Z"}
+{"level":"info","message":"Connected metb8g-M-5Zod6RCAAAE","timestamp":"2026-12-20T20:44:21.807Z"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797799471911-d72cb4e373ed","timestamp":"2026-12-20T20:44:38.843Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"info","message":"payTicket: payment initialized","reference":"EVT-1797799481488-f9ec7765a461","timestamp":"2026-12-20T20:44:42.483Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"metb8g-M-5Zod6RCAAAE","timestamp":"2026-12-20T20:44:44.073Z"}
+{"eventId":"6b283dff94494abe9eae6b7b","level":"info","message":"issueTicketForPayment: ticket issued","paymentId":"6b283e3994494abe9eae6b7d","ticketId":"6b283e5b94494abe9eae6b7e","timestamp":"2026-12-20T20:45:15.983Z","userId":"6b26ab0b632be12367bdf73a"}
+{"level":"error","message":"Socket disconnected","socketId":"7Ud_eO3GTUTkPYPUAAAD","timestamp":"2026-12-20T20:45:50.430Z"}
+{"checkedInBy":"6b22829a4f97dc6408c7d7cd","eventId":"6b283dff94494abe9eae6b7b","level":"info","message":"checkInTicket: checked in","ticketId":"6b283e5b94494abe9eae6b7e","timestamp":"2026-12-20T20:50:19.469Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-20T20:59:40.511Z"}

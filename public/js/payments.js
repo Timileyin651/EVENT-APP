@@ -245,8 +245,8 @@
   }
 
   // ---------- creator ----------
-  function detailRow(label, value) {
-    var row = el("div");
+  function detailRow(label, value, cls) {
+    var row = el("div", cls);
     row.appendChild(el("dt", null, label));
     row.appendChild(el("dd", null, value));
     return row;
@@ -264,6 +264,16 @@
     return label;
   }
 
+    // Tickets scanned = tickets checked in (status "used"), shown against tickets sold.
+  function scannedLabel(ev) {
+    var sold = Number(ev.ticketsSold) || 0;
+    var scanned = Number(ev.ticketsScanned) || 0;
+    var label = scanned + " of " + sold;
+    if (sold > 0) label += " · " + Math.round((scanned / sold) * 100) + "%";
+    return label;
+  }
+
+  // Same card shell as the events page, with sales figures instead of event details.
   // Same card shell as the events page, with sales figures instead of event details.
   function buildSalesCard(ev) {
     var card = el("article", "event-card");
@@ -274,9 +284,11 @@
     head.appendChild(el("span", "badge", ev.status));
     cardBody.appendChild(head);
 
-    var details = el("dl", "details");
+    var details = el("dl", "details details--sales");
     details.appendChild(detailRow("Attendees", String(Number(ev.attendees) || 0)));
-    details.appendChild(detailRow("Tickets sold", ticketsLabel(ev)));
+    // Side by side: Tickets sold (unchanged) and Tickets scanned (new).
+    details.appendChild(detailRow("Tickets sold", ticketsLabel(ev), "details__half"));
+    details.appendChild(detailRow("Tickets scanned", scannedLabel(ev), "details__half"));
     details.appendChild(detailRow(
       "Latest purchase",
       ev.lastPurchaseAt ? dateFmt.format(new Date(ev.lastPurchaseAt)) : "—"
@@ -341,8 +353,24 @@
     }
   }
 
+  // if (IS_CREATOR) {
+  //   loadCreatorSales();
+  // } else {
+  //   showReturnedPayment();
+  //   loadHistory();
+  // }
+
   if (IS_CREATOR) {
     loadCreatorSales();
+
+    // Check-ins happen on another page or device, so refresh the numbers when the creator
+    // comes back to this tab, and every 20 seconds while it stays open and visible.
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden && !redirecting) loadCreatorSales();
+    });
+    setInterval(function () {
+      if (!document.hidden && !redirecting) loadCreatorSales();
+    }, 20000);
   } else {
     showReturnedPayment();
     loadHistory();

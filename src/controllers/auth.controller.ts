@@ -16,6 +16,8 @@ interface RegisterBody {
   email: string;
   password: string;
   role: string;
+  fullName?: string;
+  occupation?: string;
 }
 
 interface ResetBody {
@@ -29,6 +31,17 @@ interface AuthenticatedUser extends Express.User {
   username: string;
 }
 
+// Matches maxlength on fullName and occupation in users.model.
+const MAX_PROFILE_TEXT = 100;
+
+// Trims a free-text profile field. Anything that isn't a non-empty string becomes undefined,
+// so it is simply left unset on the user instead of being stored as an empty string.
+function cleanText(value: unknown): string | undefined {
+  if (typeof value !== "string") return undefined;
+  const trimmed = value.trim();
+  return trimmed ? trimmed : undefined;
+}
+
 //register user
 async function registerUser(
   req: Request<{}, unknown, RegisterBody>,
@@ -36,6 +49,9 @@ async function registerUser(
 ): Promise<void> {
   try {
     const { username, email, password, role } = req.body ?? {};
+    const fullName = cleanText(req.body?.fullName);
+    const occupation = cleanText(req.body?.occupation);
+
     if(!username || !email || !password || !role ){
         logger.error("registerUser: All fields are required");
         res.status(400).json({
@@ -43,8 +59,28 @@ async function registerUser(
         });
         return;
     };
+
+    // The signup form can't make occupation depend on the chosen role, so it's enforced here.
+    if (role === "attendee" && !occupation) {
+      logger.error("registerUser: occupation is required for attendees");
+      res.status(400).json({
+        error: "Occupation is required for attendees",
+      });
+      return;
+    }
+
+    if (
+      (fullName && fullName.length > MAX_PROFILE_TEXT) ||
+      (occupation && occupation.length > MAX_PROFILE_TEXT)
+    ) {
+      res.status(400).json({
+        error: `Full name and occupation must be ${MAX_PROFILE_TEXT} characters or fewer`,
+      });
+      return;
+    }
+
     const user = await userModel.register(
-      new userModel({ username, email,role }),
+      new userModel({ username, email, role, fullName, occupation }),
       password,
     );
     //automatically log in the registered
@@ -211,4 +247,3 @@ async function userLogout(req:Request,res:Response,next:NextFunction):Promise<vo
 module.exports = {
     registerUser,userLogin,userLogout,resetPassword
 }
-
