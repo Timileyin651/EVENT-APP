@@ -10,6 +10,8 @@ const payment_model_1 = __importDefault(require("../models/payment.model"));
 const tickets_model_1 = __importDefault(require("../models/tickets.model"));
 const event_service_1 = require("./event.service");
 const qr_service_1 = require("./qr.service");
+const ticket_cache_1 = require("./ticket.cache");
+const { getCache, setCache } = require("./cache.services");
 const logger = require("../utils/logger");
 const MAX_ISSUE_ATTEMPTS = 5;
 const duplicateKeyField = (error) => {
@@ -69,37 +71,19 @@ const issueTicketForPayment = async (paymentId) => {
     throw new Error("Unable to generate a unique ticket after several attempts");
 };
 exports.issueTicketForPayment = issueTicketForPayment;
-const getTicketsForUser = async (userId) => {
-    if (!mongoose_1.Types.ObjectId.isValid(userId))
-        throw new event_service_1.AppError("Invalid user ID");
+const loadTicketDetails = async (userId) => {
     const tickets = await tickets_model_1.default.find({ user: userId })
-        .select("+token")
-        .sort({ createdAt: -1 })
         .populate("event", "title description location startDate endDate price")
         .populate("user", "username email fullName occupation")
         .populate("payment", "amount currency")
         .lean();
-    return Promise.all(tickets.map(async (ticket) => {
+    const details = {};
+    for (const ticket of tickets) {
         const { event, user, payment } = ticket;
-        let qrCode = null;
-        if (ticket.status === "valid") {
-            try {
-                qrCode = await (0, qr_service_1.generateQrDataUrl)(ticket.token);
-            }
-            catch (error) {
-                logger.error("getTicketsForUser: QR generation failed", {
-                    ticketId: String(ticket._id),
-                    message: error instanceof Error ? error.message : String(error),
-                });
-            }
-        }
-        return {
+        details[String(ticket._id)] = {
             _id: String(ticket._id),
             ticketNumber: ticket.ticketNumber,
-            status: ticket.status,
             issuedAt: ticket.issuedAt,
-            checkedInAt: ticket.checkedInAt ?? null,
-            qrCode,
             price: payment?.amount ?? event?.price ?? 0,
             currency: payment?.currency ?? "NGN",
             event: event
@@ -116,6 +100,45 @@ const getTicketsForUser = async (userId) => {
                 email: user?.email ?? "",
                 occupation: user?.occupation?.trim() || null,
             },
+        };
+    }
+    return details;
+};
+const getTicketsForUser = async (userId) => {
+    if (!mongoose_1.Types.ObjectId.isValid(userId))
+        throw new event_service_1.AppError("Invalid user ID");
+    const live = await tickets_model_1.default.find({ user: userId })
+        .select("status checkedInAt +token")
+        .sort({ createdAt: -1 })
+        .lean();
+    if (live.length === 0)
+        return [];
+    const key = (0, ticket_cache_1.userTicketsKey)(userId);
+    let details = (await getCache(key)) ?? {};
+    if (!live.every((t) => details[String(t._id)])) {
+        details = await loadTicketDetails(userId);
+        await setCache(key, details, ticket_cache_1.TICKET_CACHE_SECONDS);
+    }
+    return Promise.all(live
+        .filter((t) => details[String(t._id)])
+        .map(async (ticket) => {
+        let qrCode = null;
+        if (ticket.status === "valid") {
+            try {
+                qrCode = await (0, qr_service_1.generateQrDataUrl)(ticket.token);
+            }
+            catch (error) {
+                logger.error("getTicketsForUser: QR generation failed", {
+                    ticketId: String(ticket._id),
+                    message: error instanceof Error ? error.message : String(error),
+                });
+            }
+        }
+        return {
+            ...details[String(ticket._id)],
+            status: ticket.status,
+            checkedInAt: ticket.checkedInAt ?? null,
+            qrCode,
         };
     }));
 };

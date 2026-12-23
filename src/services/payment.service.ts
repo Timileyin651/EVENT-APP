@@ -10,6 +10,7 @@ const logger = require("../utils/logger");
 
 const CURRENCY = "NGN";
 
+
 // Errors that are safe to show to the user carry a status < 500.
 function fail(message: string, status = 400): Error {
   const err: any = new Error(message);

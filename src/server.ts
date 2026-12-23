@@ -12,6 +12,7 @@ const logger = require('./utils/logger')
 const registerTicketSocket = require('./sockets/ticket.socket');
 const sessionMiddleware = require('./config/session')
 const io = new Server(server);
+const { connectRedis } = require('./config/redis');
 
 //give sockets the same login session 
 io.engine.use(sessionMiddleware);
@@ -21,6 +22,15 @@ io.engine.use(passport.session());
 async function startServer(){
     try {
         await DB.connectToMongoDB();
+        //if t=redis is down the application still runs
+        try {
+            await connectRedis();
+            logger.info('Redis connection established');
+        } catch (error: unknown) {
+            logger.warn('Redis unavailable. Continuing without cache.', {
+                message: error instanceof Error ? error.message : String(error)
+            });
+        }
         registerTicketSocket(io);
         server.listen(PORT, ():void =>{
             console.log(`Server listening on PORT ${PORT}`)

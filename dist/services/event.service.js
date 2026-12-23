@@ -7,6 +7,9 @@ exports.deleteEvent = exports.updateEvent = exports.searchEvents = exports.getEv
 const mongoose_1 = require("mongoose");
 const events_model_1 = __importDefault(require("../models/events.model"));
 const payment_model_1 = __importDefault(require("../models/payment.model"));
+const ticket_cache_1 = require("./ticket.cache");
+const eventKeys = require("../utils/cacheKeys");
+const { getCache, invalidateEventLists, invalidateEventCache, setEventListCache, } = require("../services/cache.services");
 class AppError extends Error {
     status;
     constructor(message, status = 400) {
@@ -59,47 +62,99 @@ const createEvent = async (body, userId) => {
     assertId(userId, "user");
     const data = pickEditable(body);
     assertDates(data.startDate, data.endDate);
+    await invalidateEventLists();
     return events_model_1.default.create({ ...data, createdBy: userId });
 };
 exports.createEvent = createEvent;
-const getAllEvents = async () => events_model_1.default.find().sort({ createdAt: -1 });
+const getAllEvents = async () => {
+    const cackeKey = eventKeys.all;
+    const cacheEvents = await getCache(cackeKey);
+    if (cacheEvents !== null) {
+        return {
+            source: "redis",
+            data: cacheEvents,
+        };
+    }
+    const events = await events_model_1.default.find().sort({ createdAt: -1 });
+    await setEventListCache(cackeKey, events, 300);
+    return {
+        source: "mongo",
+        data: events,
+    };
+};
 exports.getAllEvents = getAllEvents;
 const getEventById = async (eventId) => {
     assertId(eventId, "event");
+    const cacheKey = eventKeys.byId(eventId);
+    const cachedEvent = await getCache(cacheKey);
+    if (cachedEvent !== null) {
+        return {
+            source: "redis",
+            data: cachedEvent
+        };
+    }
     const event = await events_model_1.default.findById(eventId);
-    if (!event)
-        throw new AppError("Event not found", 404);
-    return event;
+    await setEventListCache(cacheKey, event, 300);
+    return {
+        source: "mongo",
+        data: event
+    };
 };
 exports.getEventById = getEventById;
 const searchEvents = async (q, userId) => {
     const page = Math.max(1, Math.floor(q.page || 1));
     const limit = Math.min(50, Math.max(1, Math.floor(q.limit || 9)));
-    const filter = {};
     const term = q.search?.trim();
+    const cacheKey = eventKeys.search(JSON.stringify({
+        term: term?.toLowerCase(),
+        status: q.status || "all",
+        mine: Boolean(q.mine && userId),
+        userId: q.mine && userId ? userId : "all",
+        page,
+        limit
+    }));
+    const cacheEvents = await getCache(cacheKey);
+    if (cacheEvents !== null) {
+        return {
+            source: "redis",
+            ...cacheEvents
+        };
+    }
+    const filter = {};
     if (term) {
         const rx = new RegExp(escapeRegex(term), "i");
-        filter.$or = [{ title: rx }, { location: rx }, { description: rx }];
+        filter.$or = [
+            { title: rx },
+            { location: rx },
+            { description: rx }
+        ];
     }
-    if (q.status === "open" || q.status === "closed")
+    if (q.status === "open" || q.status === "closed") {
         filter.status = q.status;
-    if (q.mine && userId)
+    }
+    if (q.mine && userId) {
         filter.createdBy = userId;
+    }
     const [items, totalItems] = await Promise.all([
         events_model_1.default.find(filter)
             .sort({ startDate: 1 })
             .skip((page - 1) * limit)
             .limit(limit),
-        events_model_1.default.countDocuments(filter),
+        events_model_1.default.countDocuments(filter)
     ]);
-    return {
+    const result = {
         items,
         pagination: {
             currentPage: page,
             pageSize: limit,
             totalItems,
-            totalPages: Math.max(1, Math.ceil(totalItems / limit)),
-        },
+            totalPages: Math.max(1, Math.ceil(totalItems / limit))
+        }
+    };
+    await setEventListCache(cacheKey, result, 300);
+    return {
+        source: "mongo",
+        ...result
     };
 };
 exports.searchEvents = searchEvents;
@@ -112,6 +167,8 @@ const updateEvent = async (eventId, userId, body) => {
     assertDates(data.startDate ?? event.startDate, data.endDate ?? event.endDate);
     event.set(data);
     await event.save();
+    await invalidateEventCache(eventId);
+    await (0, ticket_cache_1.invalidateTicketsForEvent)(eventId);
     return event;
 };
 exports.updateEvent = updateEvent;
@@ -120,13 +177,20 @@ const deleteEvent = async (eventId, userId) => {
     const owned = await events_model_1.default.exists({ _id: eventId, createdBy: userId });
     if (!owned)
         throw new AppError("Event not found or you don't have permission", 404);
-    const hasSales = await payment_model_1.default.exists({ event: eventId, status: "successful" });
+    const hasSales = await payment_model_1.default.exists({
+        event: eventId,
+        status: "successful",
+    });
     if (hasSales) {
         throw new AppError("This event has sold tickets, so it can't be deleted. Close it to stop new registrations instead.", 409);
     }
-    const event = await events_model_1.default.findOneAndDelete({ _id: eventId, createdBy: userId });
+    const event = await events_model_1.default.findOneAndDelete({
+        _id: eventId,
+        createdBy: userId,
+    });
     if (!event)
         throw new AppError("Event not found or you don't have permission", 404);
+    await invalidateEventCache(eventId);
     return event;
 };
 exports.deleteEvent = deleteEvent;

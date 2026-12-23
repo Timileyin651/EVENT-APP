@@ -42,23 +42,27 @@ const createEventController = async (
 
 
 // GET ALL EVENTS
+
 const getAllEventsController = async (
     _req: Request,
     res: Response,
     next: NextFunction
 ): Promise<void> => {
     try {
-        const events = await getAllEvents();
+        const result = await getAllEvents();
 
         res.status(200).json({
             success: true,
-            data: events
+            source: result.source,
+            data: result.data
         });
 
     } catch (error) {
-        next(error);
+        next(error)
     }
 };
+
+
 
 
 // GET SINGLE EVENT
@@ -68,11 +72,12 @@ const getEventByIdController = async (
     next: NextFunction
 ): Promise<void> => {
     try {
-        const event = await getEventById(req.params.id);
+        const result = await getEventById(req.params.id);
 
         res.status(200).json({
             success: true,
-            data: event
+            source: result.source,
+            data: result.data
         });
 
     } catch (error) {
@@ -161,7 +166,7 @@ export const getEventsAdvanced = async (req: Request, res: Response, next: NextF
       user?._id.toString(),
     );
 
-    res.status(200).json({ success: true, data: result.items, pagination: result.pagination });
+    res.status(200).json({ success: true, source:result.source, data: result.items, pagination: result.pagination });
   } catch (error) {
     next(error);
   }

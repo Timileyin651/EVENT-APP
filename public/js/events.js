@@ -207,40 +207,6 @@
     window.history.replaceState({}, "", window.location.pathname);
   }
 
-  var historyBox = $("[data-history]");
-  var historyBody = $("[data-history-body]");
-  var historyTable = $("[data-history-table]");
-  var historyEmpty = $("[data-history-empty]");
-  var historyAlert = $("[data-history-alert]");
-  var STATUS_LABELS = { success: "Paid", pending: "Pending", failed: "Failed", abandoned: "Cancelled" };
-
-  async function loadHistory() {
-    show(historyAlert, "");
-    try {
-      var data = await api("/payment/history");
-      historyBody.replaceChildren();
-      historyTable.hidden = !data.data.length;
-      historyEmpty.hidden = data.data.length > 0;
-      data.data.forEach(function (p) {
-        var tr = el("tr");
-        tr.appendChild(el("td", null, p.email));
-        tr.appendChild(el("td", null, p.eventName));
-        tr.appendChild(el("td", "mono", p.reference));
-        tr.appendChild(el("td", null, new Intl.NumberFormat(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(p.amount)));
-        tr.appendChild(el("td", null, p.currency));
-        var st = el("td");
-        st.appendChild(el("span", "pay-status pay-status--" + p.status, STATUS_LABELS[p.status] || p.status));
-        tr.appendChild(st);
-        tr.appendChild(el("td", null, p.status === "success" && p.paidAt ? dateFmt.format(new Date(p.paidAt)) : "—"));
-        historyBody.appendChild(tr);
-      });
-    } catch (err) {
-      historyTable.hidden = true;
-      historyEmpty.hidden = true;
-      show(historyAlert, err.message);
-    }
-  }
-
   function renderEmpty() {
     var filtered = state.search || state.status || state.mine;
     var box = el("div", "empty empty--grid");
@@ -446,6 +412,5 @@
   }
 
   showReturnedPayment();
-  loadHistory();
   load();
 })();

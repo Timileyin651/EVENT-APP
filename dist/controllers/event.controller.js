@@ -26,10 +26,11 @@ const createEventController = async (req, res, next) => {
 };
 const getAllEventsController = async (_req, res, next) => {
     try {
-        const events = await getAllEvents();
+        const result = await getAllEvents();
         res.status(200).json({
             success: true,
-            data: events
+            source: result.source,
+            data: result.data
         });
     }
     catch (error) {
@@ -38,10 +39,11 @@ const getAllEventsController = async (_req, res, next) => {
 };
 const getEventByIdController = async (req, res, next) => {
     try {
-        const event = await getEventById(req.params.id);
+        const result = await getEventById(req.params.id);
         res.status(200).json({
             success: true,
-            data: event
+            source: result.source,
+            data: result.data
         });
     }
     catch (error) {
@@ -100,7 +102,7 @@ const getEventsAdvanced = async (req, res, next) => {
             page: Number(page) || 1,
             limit: Number(limit) || 9,
         }, user?._id.toString());
-        res.status(200).json({ success: true, data: result.items, pagination: result.pagination });
+        res.status(200).json({ success: true, source: result.source, data: result.items, pagination: result.pagination });
     }
     catch (error) {
         next(error);

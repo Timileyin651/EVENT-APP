@@ -181,6 +181,7 @@ async function userLogin(req: Request, res: Response): Promise<void> {
     res.status(400).json({
       message: "user authentication failed",
     });
+    return;
   }
   //jwt
   const token = jwt.sign(

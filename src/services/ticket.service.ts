@@ -9,7 +9,10 @@ import {
   generateTicketToken,
   isWellFormedToken,
 } from "./qr.service";
+import { TICKET_CACHE_SECONDS, userTicketsKey  } from './ticket.cache';
 
+
+const { getCache, setCache } = require("./cache.services");
 const logger = require("../utils/logger");
 
 // A token or ticket-number collision is astronomically unlikely, but it is handled anyway.
@@ -151,14 +154,14 @@ export interface TicketView {
   };
 }
 
-export const getTicketsForUser = async (
-  userId: Types.ObjectId | string,
-): Promise<TicketView[]> => {
-  if (!Types.ObjectId.isValid(userId)) throw new AppError("Invalid user ID");
+// The slow-changing part of a ticket, and the only part stored in Redis.
+// No token, QR code or status in here.
+type TicketDetails = Omit<TicketView, "status" | "checkedInAt" | "qrCode">;
 
+const loadTicketDetails = async (
+  userId: Types.ObjectId | string,
+): Promise<Record<string, TicketDetails>> => {
   const tickets = await Ticket.find({ user: userId })
-    .select("+token")
-    .sort({ createdAt: -1 })
     .populate<{ event: PopulatedEvent | null }>(
       "event",
       "title description location startDate endDate price",
@@ -167,51 +170,142 @@ export const getTicketsForUser = async (
     .populate<{ payment: PopulatedPayment | null }>("payment", "amount currency")
     .lean();
 
+  const details: Record<string, TicketDetails> = {};
+  for (const ticket of tickets) {
+    const { event, user, payment } = ticket;
+    details[String(ticket._id)] = {
+      _id: String(ticket._id),
+      ticketNumber: ticket.ticketNumber,
+      issuedAt: ticket.issuedAt,
+      // What was actually paid, so the ticket stays right if the creator edits the price later.
+      price: payment?.amount ?? event?.price ?? 0,
+      currency: payment?.currency ?? "NGN",
+      event: event
+        ? {
+            title: event.title,
+            description: event.description,
+            location: event.location,
+            startDate: event.startDate,
+            endDate: event.endDate,
+          }
+        : null,
+      attendee: {
+        name: user?.fullName?.trim() || user?.username || "Attendee",
+        email: user?.email ?? "",
+        occupation: user?.occupation?.trim() || null,
+      },
+    };
+  }
+  return details;
+};
+
+
+export const getTicketsForUser = async (
+  userId: Types.ObjectId | string,
+): Promise<TicketView[]> => {
+  if (!Types.ObjectId.isValid(userId)) throw new AppError("Invalid user ID");
+
+  // Always read from MongoDB: which tickets exist, their status and the QR secret.
+  // A new ticket or a check-in therefore shows immediately.
+  const live = await Ticket.find({ user: userId })
+    .select("status checkedInAt +token")
+    .sort({ createdAt: -1 })
+    .lean();
+  if (live.length === 0) return [];
+
+  const key = userTicketsKey(userId);
+  let details: Record<string, TicketDetails> = (await getCache(key)) ?? {};
+  if (!live.every((t) => details[String(t._id)])) {
+    details = await loadTicketDetails(userId);
+    await setCache(key, details, TICKET_CACHE_SECONDS);
+  }
+
   return Promise.all(
-    tickets.map(async (ticket): Promise<TicketView> => {
-      const { event, user, payment } = ticket;
-
-      let qrCode: string | null = null;
-      if (ticket.status === "valid") {
-        try {
-          qrCode = await generateQrDataUrl(ticket.token);
-        } catch (error: unknown) {
-          // One bad QR must not hide the rest of the attendee's tickets.
-          logger.error("getTicketsForUser: QR generation failed", {
-            ticketId: String(ticket._id),
-            message: error instanceof Error ? error.message : String(error),
-          });
+    live
+      .filter((t) => details[String(t._id)])
+      .map(async (ticket): Promise<TicketView> => {
+        let qrCode: string | null = null;
+        if (ticket.status === "valid") {
+          try {
+            qrCode = await generateQrDataUrl(ticket.token);
+          } catch (error: unknown) {
+            // One bad QR must not hide the rest of the attendee's tickets.
+            logger.error("getTicketsForUser: QR generation failed", {
+              ticketId: String(ticket._id),
+              message: error instanceof Error ? error.message : String(error),
+            });
+          }
         }
-      }
-
-      return {
-        _id: String(ticket._id),
-        ticketNumber: ticket.ticketNumber,
-        status: ticket.status,
-        issuedAt: ticket.issuedAt,
-        checkedInAt: ticket.checkedInAt ?? null,
-        qrCode,
-        // What was actually paid, so the ticket stays right if the creator edits the price later.
-        price: payment?.amount ?? event?.price ?? 0,
-        currency: payment?.currency ?? "NGN",
-        event: event
-          ? {
-              title: event.title,
-              description: event.description,
-              location: event.location,
-              startDate: event.startDate,
-              endDate: event.endDate,
-            }
-          : null,
-        attendee: {
-          name: user?.fullName?.trim() || user?.username || "Attendee",
-          email: user?.email ?? "",
-          occupation: user?.occupation?.trim() || null,
-        },
-      };
-    }),
+        return {
+          ...details[String(ticket._id)],
+          status: ticket.status,
+          checkedInAt: ticket.checkedInAt ?? null,
+          qrCode,
+        };
+      }),
   );
 };
+// export const getTicketsForUser = async (
+//   userId: Types.ObjectId | string,
+// ): Promise<TicketView[]> => {
+//   if (!Types.ObjectId.isValid(userId)) throw new AppError("Invalid user ID");
+
+//   const tickets = await Ticket.find({ user: userId })
+//     .select("+token")
+//     .sort({ createdAt: -1 })
+//     .populate<{ event: PopulatedEvent | null }>(
+//       "event",
+//       "title description location startDate endDate price",
+//     )
+//     .populate<{ user: PopulatedUser | null }>("user", "username email fullName occupation")
+//     .populate<{ payment: PopulatedPayment | null }>("payment", "amount currency")
+//     .lean();
+
+//   return Promise.all(
+//     tickets.map(async (ticket): Promise<TicketView> => {
+//       const { event, user, payment } = ticket;
+
+//       let qrCode: string | null = null;
+//       if (ticket.status === "valid") {
+//         try {
+//           qrCode = await generateQrDataUrl(ticket.token);
+//         } catch (error: unknown) {
+//           // One bad QR must not hide the rest of the attendee's tickets.
+//           logger.error("getTicketsForUser: QR generation failed", {
+//             ticketId: String(ticket._id),
+//             message: error instanceof Error ? error.message : String(error),
+//           });
+//         }
+//       }
+
+//       return {
+//         _id: String(ticket._id),
+//         ticketNumber: ticket.ticketNumber,
+//         status: ticket.status,
+//         issuedAt: ticket.issuedAt,
+//         checkedInAt: ticket.checkedInAt ?? null,
+//         qrCode,
+//         // What was actually paid, so the ticket stays right if the creator edits the price later.
+//         price: payment?.amount ?? event?.price ?? 0,
+//         currency: payment?.currency ?? "NGN",
+//         event: event
+//           ? {
+//               title: event.title,
+//               description: event.description,
+//               location: event.location,
+//               startDate: event.startDate,
+//               endDate: event.endDate,
+//             }
+//           : null,
+//         attendee: {
+//           name: user?.fullName?.trim() || user?.username || "Attendee",
+//           email: user?.email ?? "",
+//           occupation: user?.occupation?.trim() || null,
+//         },
+//       };
+//     }),
+//   );
+// };
 
 // ---------------------------------------------------------------------------
 // Creator check-in (Scan Events)

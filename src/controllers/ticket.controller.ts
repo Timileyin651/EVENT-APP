@@ -6,6 +6,7 @@ import {
   getTicketsForUser,
 } from "../services/ticket.service";
 
+
 // GET /ticket/mine: the signed-in attendee's own tickets.
 // The role check lives here on the server; hiding the page from creators is only cosmetic.
 export const getMyTicketsController = async (
@@ -31,6 +32,7 @@ export const getMyTicketsController = async (
       });
       return;
     }
+
 
     const tickets = await getTicketsForUser(user._id);
     res.status(200).json({ success: true, data: tickets });

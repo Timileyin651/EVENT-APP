@@ -111,6 +111,7 @@ async function userLogin(req, res) {
         res.status(400).json({
             message: "user authentication failed",
         });
+        return;
     }
     const token = jwt.sign({
         userId: user._id.toString(),

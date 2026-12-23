@@ -12,12 +12,16 @@ const logger = require('./utils/logger');
 const registerTicketSocket = require('./sockets/ticket.socket');
 const sessionMiddleware = require('./config/session');
 const io = new Server(server);
+const { connectRedis } = require('./config/redis');
 io.engine.use(sessionMiddleware);
 io.engine.use(passport.initialize());
 io.engine.use(passport.session());
 async function startServer() {
     try {
         await DB.connectToMongoDB();
+        connectRedis().catch((error) => logger.warn('Redis unavailable', {
+            message: error.message
+        }));
         registerTicketSocket(io);
         server.listen(PORT, () => {
             console.log(`Server listening on PORT ${PORT}`);
